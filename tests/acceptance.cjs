@@ -139,6 +139,12 @@ async function browserChecks(base,channel){
         assert(answers.length>20,title+' answer panel');
         await page.getByRole('tab',{name:'来源',exact:true}).click();
         const sourcePanel=page.getByRole('tabpanel',{name:'来源',exact:true});assert((await sourcePanel.textContent()).trim().length>20);
+        if(samples.length===0){
+          const groupDownload=page.waitForEvent('download',{timeout:180000});
+          await sourcePanel.getByRole('button',{name:'下载本题组（Word）',exact:true}).click();
+          const groupPath=path.join(output,channel+'-complete-group.docx');await (await groupDownload).saveAs(groupPath);
+          assert(require('./download-checks.cjs').verifyDocx(groupPath).xml.length>1000);
+        }
         assert.equal(await sourcePanel.getByRole('link',{name:/查看 Word|查看 PDF/}).count(),0);
         assert.equal(await sourcePanel.locator('a[href$=".docx"],a[href*=".pdf"]').count(),0);
         await page.getByRole('tab',{name:'原题',exact:true}).click();
@@ -169,14 +175,20 @@ async function browserChecks(base,channel){
       },images.map(i=>({...i,path:asset(base,i.path)})));
       assert.deepEqual(failures,[]);return {decoded:images.length};
     });
-    await check('basket without offline export controls, records, backup and restore',async()=>{
+    await check('basket Word download, records, backup and restore',async()=>{
       await page.goto(bank+'#/search?query='+encodeURIComponent('使至塞上'));
       await page.locator('main article').first().getByRole('heading').getByRole('button').click();
       await page.getByRole('checkbox',{name:'(2) · 情感态度理解',exact:true}).check();
       await page.getByRole('button',{name:'关闭原题预览',exact:true}).click();
       await page.getByRole('button',{name:'选题篮 · 1小问',exact:true}).click();
-      assert.equal(await page.getByRole('button',{name:/Word.*导出/}).count(),0);
-      assert.equal(await page.locator('[name="exportScope"],[name="includeAnswers"],.export-help').count(),0);
+      assert(await page.getByRole('button',{name:'下载 Word',exact:true}).isEnabled());
+      await page.locator('[name="includeAnswers"]').check();
+      const wordDownload=page.waitForEvent('download',{timeout:180000});
+      await page.getByRole('button',{name:'下载 Word',exact:true}).click();
+      const wordPath=path.join(output,channel+'-selected-question.docx');
+      await (await wordDownload).saveAs(wordPath);
+      const word=require('./download-checks.cjs').verifyDocx(wordPath);
+      assert(word.xml.includes('使至塞上'));assert(word.xml.includes('大漠孤烟直'));
       await page.screenshot({path:path.join(output,channel+'-online-basket.png')});
       await page.getByRole('button',{name:'记录使用',exact:true}).click();
       const form=page.getByRole('dialog',{name:'记录使用',exact:true});
@@ -219,6 +231,10 @@ async function browserChecks(base,channel){
       assert.equal(await page.getByRole('button',{name:/下载.*Word|扫描卷/}).count(),0);
       assert.equal(await page.getByRole('link',{name:'查看试卷',exact:true}).count(),1);
       assert.equal(await page.getByRole('link',{name:'查看参考答案',exact:true}).count(),1);
+      const examWord=page.getByRole('link',{name:'下载试卷（Word）',exact:true});assert.equal(await examWord.count(),1);
+      const examDownload=page.waitForEvent('download');await examWord.click();
+      const examPath=path.join(output,channel+'-exam-original.docx');await (await examDownload).saveAs(examPath);
+      assert.equal(hash(fs.readFileSync(examPath)),'112e8287161ddb62eb60b37a289b06d9d2ff4ba796826a8f8da41b0f6cb01ee5');
       assert(!/桌面|A3双栏留白Word|原附件可下载/.test(await page.locator('#detail').textContent()));
       await page.screenshot({path:path.join(output,channel+'-exam-online-actions.png')});
       await page.getByRole('row',{name:'12 人物理解与塑造、人物形象 阅读',exact:true}).getByRole('button',{name:'阅读',exact:true}).click();
@@ -257,6 +273,8 @@ async function browserChecks(base,channel){
       await extra.close();
       return {overview:true,maintenanceRoute:'home',help:true,mobileOverflow:false,networkRecoveryMessage:true};
     });
+    await check('query explanatory copy removed and existing download resource preserved',()=>
+      require('./query-copy-checks.cjs')({page,base,asset,output,channel}));
     await check('no blocking JavaScript, CSP, missing core resource or offline Word request',async()=>{
       assert.deepEqual(result.pageErrors,[]);assert.deepEqual(result.csp,[]);assert.deepEqual(result.httpErrors,[]);
       const blocked=result.failedRequests.filter(r=>r.error!=='net::ERR_ABORTED');assert.deepEqual(blocked,[]);
