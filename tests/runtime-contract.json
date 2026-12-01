@@ -1,5 +1,5 @@
 {
-  "version": "v0.2.1-web-min.2",
+  "version": "v0.2.1-web-min.3",
   "dataVersion": "V1.2+第001-008批答案+教师工作台质检20261030+石家庄本地新题32组123问_20261030+417小问标签校订20261030+非标签整改20261031+WY-V5-final-20261101+MODERN36-20261101+POETRY12-20261101 +QUALITY-V1-20261101+MODERN-THEME-20261101+MODERN-THEME-HUMAN-FINAL-20261101+现代文教师40篇_20261123",
   "bankId": "junior-chinese-624",
   "groups": 694,
@@ -4302,24 +4302,19 @@
       "bytes": 0
     },
     {
-      "path": "00_打开说明.txt",
-      "sha256": "406942077fff960f1f92b29b0f75c7ca747dd2f7a51c59344e88ce42eb21ca34",
-      "bytes": 1543
-    },
-    {
       "path": "A包分层规则.json",
       "sha256": "a232620c2a1fb4b88b12284f264098f36f349f39f2a71edd1bf68a1617d7de2c",
       "bytes": 685
     },
     {
       "path": "index.html",
-      "sha256": "9c321fdb41cc34d72ca6d5362a5d056da92f4a70fd7add8bd896ced6e049d6c6",
-      "bytes": 2741
+      "sha256": "2c687186bd01362e00962f7d71b6f4d07fcf57eff4e3a5e44723ee24726bb729",
+      "bytes": 2760
     },
     {
       "path": "online-bootstrap.js",
-      "sha256": "27c7a0ef9658ece2f744071b44575314d3d920bb37cebc7e841559cbdc73588f",
-      "bytes": 3834
+      "sha256": "f60f04b1f7c083bfce57a5c563223f2c1f03d9895f45bf6021e553051c9dc0c9",
+      "bytes": 3853
     },
     {
       "path": "online-data/004343acc25894918cb21a1c.json.gz",
@@ -8423,8 +8418,8 @@
     },
     {
       "path": "online-release.json",
-      "sha256": "e00bb970b32f7298f33ef1b028971d8fe9c365e78818d20a3dde3726341176ef",
-      "bytes": 188
+      "sha256": "2d35f078796ec7c8e3c5afe3eb39448560f47f2fe6ad599d1588a6600f25da34",
+      "bytes": 183
     },
     {
       "path": "README.md",
@@ -8433,8 +8428,8 @@
     },
     {
       "path": "使用说明.html",
-      "sha256": "f88bf26274c6d550f3b603731ecb742e3a00a4e9b85c72272b9e17a79d7e289b",
-      "bytes": 4171
+      "sha256": "92560a4eb51175db50df9f86357b1cabc850d466b47d7bc19c406b2770936378",
+      "bytes": 3811
     },
     {
       "path": "工作台资源/shell.js",
@@ -8488,13 +8483,8 @@
     },
     {
       "path": "打开教研工作台.html",
-      "sha256": "9c321fdb41cc34d72ca6d5362a5d056da92f4a70fd7add8bd896ced6e049d6c6",
-      "bytes": 2741
-    },
-    {
-      "path": "扩展包安装说明.txt",
-      "sha256": "406942077fff960f1f92b29b0f75c7ca747dd2f7a51c59344e88ce42eb21ca34",
-      "bytes": 1543
+      "sha256": "2c687186bd01362e00962f7d71b6f4d07fcf57eff4e3a5e44723ee24726bb729",
+      "bytes": 2760
     },
     {
       "path": "版本.json",
@@ -8503,13 +8493,13 @@
     },
     {
       "path": "精品题库/打开题库.html",
-      "sha256": "1ab7151b6894f0ba3adce4aa34eb022c5b295f74f7c5e397b88d43ec8d8727ab",
+      "sha256": "06aa163e4f6e83fd05acac0cad600b378ac1fb8341b10cf9b212d38cd08d62bb",
       "bytes": 1607
     },
     {
       "path": "精品题库/运行资源/原件入口.js",
-      "sha256": "8bb2253c2ac4df444e210c8b8c8ac212f6f969789cbcb8c34c7bb122f65a040b",
-      "bytes": 2714
+      "sha256": "91c877282a61e79dfafb82efe26bbfce9da6d575adafb785009ebe3e28b16892",
+      "bytes": 1236
     },
     {
       "path": "精品题库/运行资源/按需加载.js",
@@ -8523,8 +8513,8 @@
     },
     {
       "path": "精品题库/运行资源/题库应用.js",
-      "sha256": "303a7595342d2155499c056667d64dbc48e4acd938847c2e65a3e38fe8c9fffb",
-      "bytes": 410997
+      "sha256": "1949a87f7c92d540e822f4a4e7e1c3c87161a121983f72fdde0d351e13a1eb4f",
+      "bytes": 405236
     },
     {
       "path": "精品题库/运行资源/题库样式.css",
@@ -8538,8 +8528,8 @@
     },
     {
       "path": "考情查询/app/dynamic-app.js",
-      "sha256": "9541141e47a75e4cc9729975d5accd2f2dc3b0f9800bbe4a1642e60a181ee694",
-      "bytes": 48664
+      "sha256": "dec09ebf333a2f0614f0fb50537ad552254b54b1f6fcb6cdc6d7b2a9b5f2bc14",
+      "bytes": 48989
     },
     {
       "path": "考情查询/app/dynamic.css",
@@ -9068,8 +9058,8 @@
     },
     {
       "path": "考情查询/打开考情查询.html",
-      "sha256": "8a23bb6cd24495fcb01cb01d77d29b187383cf1ff37639f20b671c8d9167dbdc",
-      "bytes": 3878
+      "sha256": "433cca3085b0cafd90830f15a0c05239fa7e4a8b2e145e5af5898f112014275b",
+      "bytes": 3871
     }
   ]
 }

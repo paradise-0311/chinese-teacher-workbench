@@ -139,6 +139,8 @@ async function browserChecks(base,channel){
         assert(answers.length>20,title+' answer panel');
         await page.getByRole('tab',{name:'来源',exact:true}).click();
         const sourcePanel=page.getByRole('tabpanel',{name:'来源',exact:true});assert((await sourcePanel.textContent()).trim().length>20);
+        assert.equal(await sourcePanel.getByRole('link',{name:/查看 Word|查看 PDF/}).count(),0);
+        assert.equal(await sourcePanel.locator('a[href$=".docx"],a[href*=".pdf"]').count(),0);
         await page.getByRole('tab',{name:'原题',exact:true}).click();
         if(id==='八上秋季-JY-017'){
           const images=panel.locator('img');assert((await images.count())>=2);
@@ -167,13 +169,15 @@ async function browserChecks(base,channel){
       },images.map(i=>({...i,path:asset(base,i.path)})));
       assert.deepEqual(failures,[]);return {decoded:images.length};
     });
-    await check('basket, offline-only Word action, records, backup and restore',async()=>{
+    await check('basket without offline export controls, records, backup and restore',async()=>{
       await page.goto(bank+'#/search?query='+encodeURIComponent('使至塞上'));
       await page.locator('main article').first().getByRole('heading').getByRole('button').click();
       await page.getByRole('checkbox',{name:'(2) · 情感态度理解',exact:true}).check();
       await page.getByRole('button',{name:'关闭原题预览',exact:true}).click();
       await page.getByRole('button',{name:'选题篮 · 1小问',exact:true}).click();
-      assert(await page.getByRole('button',{name:'Word 导出（离线版）',exact:true}).isDisabled());
+      assert.equal(await page.getByRole('button',{name:/Word.*导出/}).count(),0);
+      assert.equal(await page.locator('[name="exportScope"],[name="includeAnswers"],.export-help').count(),0);
+      await page.screenshot({path:path.join(output,channel+'-online-basket.png')});
       await page.getByRole('button',{name:'记录使用',exact:true}).click();
       const form=page.getByRole('dialog',{name:'记录使用',exact:true});
       await form.getByRole('textbox',{name:'课次',exact:true}).fill('在线自动验收');
@@ -211,12 +215,47 @@ async function browserChecks(base,channel){
       const results=page.getByRole('region',{name:'搜索结果',exact:true});
       await results.getByRole('link',{name:'2026-2027 学年河北省石家庄市第十七中学八年级（上）期中语文试卷',exact:true}).click();
       await page.getByRole('button',{name:'关闭详情',exact:true}).waitFor();
+      assert.equal(await page.locator('#detail [data-action="resource-help"]').count(),0);
+      assert.equal(await page.getByRole('button',{name:/下载.*Word|扫描卷/}).count(),0);
+      assert.equal(await page.getByRole('link',{name:'查看试卷',exact:true}).count(),1);
+      assert.equal(await page.getByRole('link',{name:'查看参考答案',exact:true}).count(),1);
+      assert(!/桌面|A3双栏留白Word|原附件可下载/.test(await page.locator('#detail').textContent()));
+      await page.screenshot({path:path.join(output,channel+'-exam-online-actions.png')});
       await page.getByRole('row',{name:'12 人物理解与塑造、人物形象 阅读',exact:true}).getByRole('button',{name:'阅读',exact:true}).click();
       const details=page.getByRole('dialog',{name:'原题与来源详情',exact:true});
       assert((await details.textContent()).includes('与战士同甘共苦'));
       assert((await details.textContent()).includes('地球上的红飘带'));
       const formalPapers=await page.evaluate(()=>KQ_V02_FACTS.papers.filter(p=>p.main_sample).length);
       assert.equal(formalPapers,146);return {formalPapers};
+    });
+    await check('online overview, retired maintenance route, help and recoverable network error',async()=>{
+      const extra=await context.newPage();
+      await extra.goto(bank+'#/overview');
+      await extra.getByRole('heading',{name:'题库概况',exact:true}).waitFor();
+      const overview=await extra.locator('main').textContent();
+      assert(overview.includes('阅读完整材料与答案'));assert(!/导出 Word|原卷和参考答案文件/.test(overview));
+      await extra.screenshot({path:path.join(output,channel+'-online-overview.png')});
+      await extra.goto(bank+'#/manage');
+      await extra.getByRole('heading',{name:'初中语文精品题库',exact:true}).waitFor();
+      assert.equal(await extra.locator('.management-page').count(),0);
+      assert.equal(new URL(extra.url()).hash,'#/home');
+      await extra.goto(asset(base,'使用说明.html'));
+      const help=await extra.locator('main').textContent();
+      assert(!/R原件资源包|M档案包|返回考情查询|完整解压|安装并校验|在线精简版/.test(help));
+      assert(help.includes('备份教学记录')&&help.includes('恢复教学记录'));
+      assert(help.includes('题库搜索首页')&&help.includes('教师工作台'));
+      await extra.setViewportSize({width:390,height:844});
+      assert(await extra.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      await extra.screenshot({path:path.join(output,channel+'-online-help-mobile.png'),fullPage:true});
+      // Failure injection is confined to this disposable automated-test page.
+      await extra.route('**/online-data/**',route=>route.abort('failed'));
+      await extra.goto(asset(base,'考情查询/打开考情查询.html'));
+      await extra.getByRole('heading',{name:'查询数据未能加载',exact:true}).waitFor();
+      const error=await extra.locator('#fatalError').textContent();
+      assert(error.includes('网络连接')&&error.includes('刷新'));
+      assert(!/本地数据|解压|A主包/.test(error));
+      await extra.close();
+      return {overview:true,maintenanceRoute:'home',help:true,mobileOverflow:false,networkRecoveryMessage:true};
     });
     await check('no blocking JavaScript, CSP, missing core resource or offline Word request',async()=>{
       assert.deepEqual(result.pageErrors,[]);assert.deepEqual(result.csp,[]);assert.deepEqual(result.httpErrors,[]);
