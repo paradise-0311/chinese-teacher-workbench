@@ -1,11 +1,11 @@
 {
   "asset": "site.zip",
-  "sha256": "c32df7f98d46572eb05f75fca81b1d57e4045d687c91a9d033936bbc8a282fdc",
-  "bytes": 134219442,
+  "sha256": "f93aa64a5b1141397fb688975e3588e6b4a760517430a7e07ba5950e4656e29b",
+  "bytes": 134218881,
   "files": 1221,
   "papers": 146,
   "groups": 694,
   "questions": 3086,
-  "version": "v0.2.1-web-min.5",
+  "version": "v0.2.1-web-min.6",
   "dataVersion": "V1.2+第001-008批答案+教师工作台质检20261030+石家庄本地新题32组123问_20261030+417小问标签校订20261030+非标签整改20261031+WY-V5-final-20261101+MODERN36-20261101+POETRY12-20261101 +QUALITY-V1-20261101+MODERN-THEME-20261101+MODERN-THEME-HUMAN-FINAL-20261101+现代文教师40篇_20261123"
 }

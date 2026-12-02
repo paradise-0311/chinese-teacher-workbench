@@ -1,5 +1,5 @@
 {
-  "version": "v0.2.1-web-min.5",
+  "version": "v0.2.1-web-min.6",
   "dataVersion": "V1.2+第001-008批答案+教师工作台质检20261030+石家庄本地新题32组123问_20261030+417小问标签校订20261030+非标签整改20261031+WY-V5-final-20261101+MODERN36-20261101+POETRY12-20261101 +QUALITY-V1-20261101+MODERN-THEME-20261101+MODERN-THEME-HUMAN-FINAL-20261101+现代文教师40篇_20261123",
   "bankId": "junior-chinese-624",
   "groups": 694,
@@ -4308,12 +4308,12 @@
     },
     {
       "path": "index.html",
-      "sha256": "151a59285b4e9d2ddd6c5406c8175614c4402522d865787e7360d4b3c7e04087",
+      "sha256": "344f2863325d34ab48fc4cd0a43c295a58fdc88e73b813a732c0787f9be11615",
       "bytes": 2760
     },
     {
       "path": "online-bootstrap.js",
-      "sha256": "11e550b70aeeb1b3019ae5665da555b7019020fef1204f7c679e19d0c6dbd78c",
+      "sha256": "5d8233e3f7afdddf37b3a6bead5d799781bf9d74091bfb778b81f998eef901b2",
       "bytes": 3955
     },
     {
@@ -8423,7 +8423,7 @@
     },
     {
       "path": "online-release.json",
-      "sha256": "396929e76accb4a906c0488a0cfb0d74c7d889b4d3f26d10bfa8880cc5418d54",
+      "sha256": "26aa916e808e0bf53b28bc2a0416355d5b2186440db0ee1bf56cd69f37cfef6c",
       "bytes": 1149
     },
     {
@@ -8478,8 +8478,8 @@
     },
     {
       "path": "工作台资源/试卷下载.js",
-      "sha256": "d3f17cdc9dd5f8870a8f50a1270810ebc996e56a1e6544ea5f32a0e4f76c2674",
-      "bytes": 87834
+      "sha256": "a80e1daca6a2ae012c2831337a2833ea61c6dfb98edbb88b726a923498079fe8",
+      "bytes": 86967
     },
     {
       "path": "工作台资源/题库导航修复.css",
@@ -8493,7 +8493,7 @@
     },
     {
       "path": "打开教研工作台.html",
-      "sha256": "151a59285b4e9d2ddd6c5406c8175614c4402522d865787e7360d4b3c7e04087",
+      "sha256": "344f2863325d34ab48fc4cd0a43c295a58fdc88e73b813a732c0787f9be11615",
       "bytes": 2760
     },
     {
@@ -8503,7 +8503,7 @@
     },
     {
       "path": "精品题库/打开题库.html",
-      "sha256": "b4087cef8ff90ffc0b375eab1c99b51df40c8ce21e723da61dbea60999b419c1",
+      "sha256": "0124396a6d512b6853191b1ade42a044aebd0abc9d924732cb0c47e243274e74",
       "bytes": 1607
     },
     {
@@ -10398,7 +10398,7 @@
     },
     {
       "path": "考情查询/打开考情查询.html",
-      "sha256": "0a3c8f402fef60c397574cc5ae51325c3393f66c5217b21cc60ba06aa787b375",
+      "sha256": "98637580df4da3b06e3a07e3ec3f695ffbe65d44d61b6d9ac5c5684c89fe7429",
       "bytes": 3871
     }
   ]
