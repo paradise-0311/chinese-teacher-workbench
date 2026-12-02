@@ -38,6 +38,8 @@ jobs:
           gh release download "$RELEASE_TAG" --pattern site.zip
       - name: Verify and extract
         run: python deploy.py
+      - name: Verify every exam download layout
+        run: node tests/exam-download-integrity.cjs _site
       - name: Validate HTTP project-directory runtime before publishing
         run: npm run test:http
       - uses: actions/configure-pages@v5

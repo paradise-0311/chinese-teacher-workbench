@@ -165,7 +165,7 @@ async function browserChecks(base,channel){
     await check('all referenced images decode in the actual browser',async()=>{
       const images=contract.images.filter(i=>i.referenced);
       const failures=await page.evaluate(async list=>{
-        let next=0;const bad=[];await Promise.all(Array.from({length:8},async()=>{
+        let next=0;const bad=[];await Promise.all(Array.from({length:2},async()=>{
           while(next<list.length){const item=list[next++];await new Promise(resolve=>{
             const image=new Image(),timer=setTimeout(()=>{bad.push(item.path+' timeout');resolve();},30000);
             image.onload=()=>{clearTimeout(timer);if(!image.naturalWidth)bad.push(item.path);resolve();};
@@ -231,7 +231,7 @@ async function browserChecks(base,channel){
       assert.equal(await page.getByRole('button',{name:/下载.*Word|扫描卷/}).count(),0);
       assert.equal(await page.getByRole('link',{name:'查看试卷',exact:true}).count(),1);
       assert.equal(await page.getByRole('link',{name:'查看参考答案',exact:true}).count(),1);
-      const examWord=page.getByRole('link',{name:'下载试卷（Word）',exact:true});assert.equal(await examWord.count(),1);
+      const examWord=page.getByRole('link',{name:'下载试卷（A3 Word）',exact:true});assert.equal(await examWord.count(),1);
       const examDownload=page.waitForEvent('download');await examWord.click();
       const examPath=path.join(output,channel+'-exam-original.docx');await (await examDownload).saveAs(examPath);
       assert.equal(hash(fs.readFileSync(examPath)),'112e8287161ddb62eb60b37a289b06d9d2ff4ba796826a8f8da41b0f6cb01ee5');
@@ -244,6 +244,7 @@ async function browserChecks(base,channel){
       const formalPapers=await page.evaluate(()=>KQ_V02_FACTS.papers.filter(p=>p.main_sample).length);
       assert.equal(formalPapers,146);return {formalPapers};
     });
+    await check('formatted A3 papers and A4 answers are the actual downloads',()=>require('./exam-download-checks.cjs').check({page,base,asset,output,channel}));
     await check('online overview, retired maintenance route, help and recoverable network error',async()=>{
       const extra=await context.newPage();
       await extra.goto(bank+'#/overview');
@@ -296,7 +297,7 @@ async function browserChecks(base,channel){
   if(!base.endsWith('/'))base+='/';report.base=base;
   try{
     if(!process.argv.includes('--skip-resource-audit'))await step(report.checks,'all runtime bytes, all content shards and all image mappings',()=>verifyResources(base));
-    report.browsers=await Promise.all(channels.map(c=>browserChecks(base,c)));
+    report.browsers=[];for(const c of channels)report.browsers.push(await browserChecks(base,c));
     assert(report.browsers.every(b=>b.passed),'One or more real browser acceptance checks failed');report.passed=true;
   }catch(e){report.passed=false;report.error=e.stack;process.exitCode=1;}
   finally{hosted?.server.close();report.finishedAt=new Date().toISOString();fs.writeFileSync(path.join(output,'summary.json'),JSON.stringify(report,null,2));}

@@ -1,0 +1,2152 @@
+{
+  "w07|D24_CA": {
+    "paper": {
+      "url": "downloads/95315b0f762c0995a06863910deb2707c4420782a3aa39872a07d53525437f13.docx",
+      "name": "2024年河北省石家庄市长安区中考语文一模试卷.docx",
+      "sha256": "95315b0f762c0995a06863910deb2707c4420782a3aa39872a07d53525437f13",
+      "bytes": 32135,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/a7f8a7d1c3690cd0a3161ce5835da94e4f69b512ed9bcb22bdb2b108a30470a5.docx",
+      "name": "2024年河北省石家庄市长安区中考语文一模参考答案.docx",
+      "sha256": "a7f8a7d1c3690cd0a3161ce5835da94e4f69b512ed9bcb22bdb2b108a30470a5",
+      "bytes": 160288,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D24_XH": {
+    "paper": {
+      "url": "downloads/10b6da274507ca3b026ad6b5becd1f6190d15825cd0efc6916bc0721b12f8bc1.docx",
+      "name": "2024年河北省石家庄市新华区中考语文一模试卷.docx",
+      "sha256": "10b6da274507ca3b026ad6b5becd1f6190d15825cd0efc6916bc0721b12f8bc1",
+      "bytes": 31072,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/df6757c13aa0684016800a9b0b46a807703f072705e603d631bd6f4641e18c6d.docx",
+      "name": "2024年河北省石家庄市新华区中考语文一模参考答案.docx",
+      "sha256": "df6757c13aa0684016800a9b0b46a807703f072705e603d631bd6f4641e18c6d",
+      "bytes": 155277,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D24_YH": {
+    "paper": {
+      "url": "downloads/c9b67a9b19433387b8da8f6a63ccc0e07c8dbd3e0d1abc3a5042fcf0c6f8f90c.docx",
+      "name": "2024年河北省石家庄市裕华区中考语文一模试卷.docx",
+      "sha256": "c9b67a9b19433387b8da8f6a63ccc0e07c8dbd3e0d1abc3a5042fcf0c6f8f90c",
+      "bytes": 29031,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/fcc5289498674d65726eb9a217e751ebf29390c47ad024e19490d278cef66f1f.docx",
+      "name": "2024年河北省石家庄市裕华区中考语文一模参考答案.docx",
+      "sha256": "fcc5289498674d65726eb9a217e751ebf29390c47ad024e19490d278cef66f1f",
+      "bytes": 151618,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D25_CA": {
+    "paper": {
+      "url": "downloads/7c325fc46e817cfba97b58cb09f1b558afc44fefaaa9465c1c24fb02b467330c.docx",
+      "name": "2025年河北省石家庄市长安区中考语文一模试卷.docx",
+      "sha256": "7c325fc46e817cfba97b58cb09f1b558afc44fefaaa9465c1c24fb02b467330c",
+      "bytes": 409005,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/d5467ccec762e37a3208bed02a02d991ed1d8c67882450f6cfdf24fc014ec1fd.docx",
+      "name": "2025年河北省石家庄市长安区中考语文一模参考答案.docx",
+      "sha256": "d5467ccec762e37a3208bed02a02d991ed1d8c67882450f6cfdf24fc014ec1fd",
+      "bytes": 899237,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D25_QX": {
+    "paper": {
+      "url": "downloads/26a89fef3c79823e22858cfdd41485c51bb1b9977fe61c83e708612463c6f50f.docx",
+      "name": "2025年河北省石家庄市桥西区中考语文一模试卷.docx",
+      "sha256": "26a89fef3c79823e22858cfdd41485c51bb1b9977fe61c83e708612463c6f50f",
+      "bytes": 127652,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/22d534dd7056868cd3daf684963ccb3d7f7626c9d14e2081f89f25d2aad3e5f7.docx",
+      "name": "2025年河北省石家庄市桥西区中考语文一模参考答案.docx",
+      "sha256": "22d534dd7056868cd3daf684963ccb3d7f7626c9d14e2081f89f25d2aad3e5f7",
+      "bytes": 350857,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D25_XH": {
+    "paper": {
+      "url": "downloads/06f8585b61a941b01031d029a2423801a366bf8d6fe825b2a3d58c55148ac062.docx",
+      "name": "2025年河北省石家庄市新华区中考语文一模试卷.docx",
+      "sha256": "06f8585b61a941b01031d029a2423801a366bf8d6fe825b2a3d58c55148ac062",
+      "bytes": 111209,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/6046488b2eba032c8da6c92c7ecd50edf496bb7a387e0231e4c6d0b7a94c4305.docx",
+      "name": "2025年河北省石家庄市新华区中考语文一模参考答案.docx",
+      "sha256": "6046488b2eba032c8da6c92c7ecd50edf496bb7a387e0231e4c6d0b7a94c4305",
+      "bytes": 317910,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D25_YH": {
+    "paper": {
+      "url": "downloads/439c19cfb84dfbb8116b4f459f148e09e42645a63f67180b12857fe5a87b6676.docx",
+      "name": "2025年河北省石家庄市裕华区中考语文一模试卷.docx",
+      "sha256": "439c19cfb84dfbb8116b4f459f148e09e42645a63f67180b12857fe5a87b6676",
+      "bytes": 34206,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/c7eebe2f64d151c8c8548626daaa1e61700e031f883222e0d0ee93a006b2f59d.docx",
+      "name": "2025年河北省石家庄市裕华区中考语文一模参考答案.docx",
+      "sha256": "c7eebe2f64d151c8c8548626daaa1e61700e031f883222e0d0ee93a006b2f59d",
+      "bytes": 160665,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D26_CA": {
+    "paper": {
+      "url": "downloads/3c2c6026e0445fab529fded823c705325755e68e0565255b24da6b3defe4ff7f.docx",
+      "name": "2026年河北省石家庄市长安区中考语文一模试卷.docx",
+      "sha256": "3c2c6026e0445fab529fded823c705325755e68e0565255b24da6b3defe4ff7f",
+      "bytes": 30940,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/6de8cd95fbfe1d754f420a0d1375ccf0842f9e770b3106c2547ce668345b21d0.docx",
+      "name": "2026年河北省石家庄市长安区中考语文一模参考答案.docx",
+      "sha256": "6de8cd95fbfe1d754f420a0d1375ccf0842f9e770b3106c2547ce668345b21d0",
+      "bytes": 159515,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D26_QX": {
+    "paper": {
+      "url": "downloads/a88523fff9e22ce6eed333681eb919152b4f1ac41742b4f1f795c39d34e75c68.docx",
+      "name": "2026年河北省石家庄市桥西区中考语文一模试卷.docx",
+      "sha256": "a88523fff9e22ce6eed333681eb919152b4f1ac41742b4f1f795c39d34e75c68",
+      "bytes": 696551,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/150e54da4321604f7143d5d30797c1b4e3ae02a524a64bcf626ff1f629fbb52b.docx",
+      "name": "2026年河北省石家庄市桥西区中考语文一模参考答案.docx",
+      "sha256": "150e54da4321604f7143d5d30797c1b4e3ae02a524a64bcf626ff1f629fbb52b",
+      "bytes": 1481157,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D26_XH": {
+    "paper": {
+      "url": "downloads/d9a07541857be797b302e5b9f67692358b5bb002907175810f03cdc058006fc1.docx",
+      "name": "2026年河北省石家庄市新华区中考语文一模试卷.docx",
+      "sha256": "d9a07541857be797b302e5b9f67692358b5bb002907175810f03cdc058006fc1",
+      "bytes": 33122,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/5f98c72c640bb61b478eb05b81c07d9ab5897d065f0e348b1e431f3565f668a5.docx",
+      "name": "2026年河北省石家庄市新华区中考语文一模参考答案.docx",
+      "sha256": "5f98c72c640bb61b478eb05b81c07d9ab5897d065f0e348b1e431f3565f668a5",
+      "bytes": 160405,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|D26_YH": {
+    "paper": {
+      "url": "downloads/e6a24b25b01383f79b32c01d93d8e212a94f651867fa7e878ef3e47c999b7dc2.docx",
+      "name": "2026年河北省石家庄市裕华区中考语文模拟试卷.docx",
+      "sha256": "e6a24b25b01383f79b32c01d93d8e212a94f651867fa7e878ef3e47c999b7dc2",
+      "bytes": 192053,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/7fe4b542d16f43a9a6334023669793f7bc391cd7a57c4ef19babe50727c9d02c.docx",
+      "name": "2026年河北省石家庄市裕华区中考语文模拟参考答案.docx",
+      "sha256": "7fe4b542d16f43a9a6334023669793f7bc391cd7a57c4ef19babe50727c9d02c",
+      "bytes": 478944,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|MOCK2024_1": {
+    "paper": {
+      "url": "downloads/e50d5bf3b18605140d2d6bf2d06b0ec683879290d3dc2a673e930b96ad4af51a.docx",
+      "name": "2024年河北省石家庄市中考语文一模试卷.docx",
+      "sha256": "e50d5bf3b18605140d2d6bf2d06b0ec683879290d3dc2a673e930b96ad4af51a",
+      "bytes": 97424,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/1bcac430fdd974cef3bc2244c1285071c48187bf468d5313985aa512b493f2d1.docx",
+      "name": "2024年河北省石家庄市中考语文一模参考答案.docx",
+      "sha256": "1bcac430fdd974cef3bc2244c1285071c48187bf468d5313985aa512b493f2d1",
+      "bytes": 285085,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|MOCK2025_1": {
+    "paper": {
+      "url": "downloads/e2050f09e19dd28b677e5f71c17f80c150614d489d14f770b2d5f9dbd56484e9.docx",
+      "name": "2025年河北省石家庄市中考语文一模试卷.docx",
+      "sha256": "e2050f09e19dd28b677e5f71c17f80c150614d489d14f770b2d5f9dbd56484e9",
+      "bytes": 206345,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/ba3ef587cb32826f47cbc8fff8d80595894b3b200df227a7b75fc3fb5a8ac261.docx",
+      "name": "2025年河北省石家庄市中考语文一模参考答案.docx",
+      "sha256": "ba3ef587cb32826f47cbc8fff8d80595894b3b200df227a7b75fc3fb5a8ac261",
+      "bytes": 501467,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|MOCK2025_2": {
+    "paper": {
+      "url": "downloads/36212e41fc854f91fc7a3d2b00489ca0e0d5b837da8ec94a426961a6a3ddf01a.docx",
+      "name": "2025年河北省石家庄市中考语文二模试卷.docx",
+      "sha256": "36212e41fc854f91fc7a3d2b00489ca0e0d5b837da8ec94a426961a6a3ddf01a",
+      "bytes": 112996,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/083f30f80f7a7d63989179ebd38329d7518b4c788deeddc22f796364e9d3dfca.docx",
+      "name": "2025年河北省石家庄市中考语文二模参考答案.docx",
+      "sha256": "083f30f80f7a7d63989179ebd38329d7518b4c788deeddc22f796364e9d3dfca",
+      "bytes": 312771,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|MOCK2026_1": {
+    "paper": {
+      "url": "downloads/e1710b0236a9a48bcfc32ead407952e13ca24231aee14613eeb5c523b39dfae3.docx",
+      "name": "2026年河北省石家庄市中考语文一模试卷.docx",
+      "sha256": "e1710b0236a9a48bcfc32ead407952e13ca24231aee14613eeb5c523b39dfae3",
+      "bytes": 271813,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/5f64f6c4e1c78d3d6b8ca9437363b59e790d1633d82b3696783c9a5488c8d198.docx",
+      "name": "2026年河北省石家庄市中考语文一模参考答案.docx",
+      "sha256": "5f64f6c4e1c78d3d6b8ca9437363b59e790d1633d82b3696783c9a5488c8d198",
+      "bytes": 618378,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|MOCK2026_2": {
+    "paper": {
+      "url": "downloads/6e16578113ffd2fd8e583baa2277fefbde74549585321d29793cf95972ea7520.docx",
+      "name": "2026年河北省石家庄市中考语文二模试卷.docx",
+      "sha256": "6e16578113ffd2fd8e583baa2277fefbde74549585321d29793cf95972ea7520",
+      "bytes": 128626,
+      "format": "A3横向双栏"
+    }
+  },
+  "w07|ZK2024": {
+    "paper": {
+      "url": "downloads/5a9997808143392f1b78852bb11599c7bffe34589c9bad548995eac1884d0223.docx",
+      "name": "2024年河北省中考语文试卷.docx",
+      "sha256": "5a9997808143392f1b78852bb11599c7bffe34589c9bad548995eac1884d0223",
+      "bytes": 68932,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/fcc28ba891d08ae3a13ab6a179c687090b65ca3145251a711f3ec80bdd480d30.docx",
+      "name": "2024年河北省中考语文参考答案.docx",
+      "sha256": "fcc28ba891d08ae3a13ab6a179c687090b65ca3145251a711f3ec80bdd480d30",
+      "bytes": 227915,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|ZK2025": {
+    "paper": {
+      "url": "downloads/aa58dc359025957815380745cc14f68600002ca70decb110e2682cac2554fcb1.docx",
+      "name": "2025年河北省中考语文试卷.docx",
+      "sha256": "aa58dc359025957815380745cc14f68600002ca70decb110e2682cac2554fcb1",
+      "bytes": 150074,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/f59f44e411bdd669a1de9101ab17254c4b4646769ca5326e4c905b2262dd972e.docx",
+      "name": "2025年河北省中考语文参考答案.docx",
+      "sha256": "f59f44e411bdd669a1de9101ab17254c4b4646769ca5326e4c905b2262dd972e",
+      "bytes": 389946,
+      "format": "A4纵向单栏"
+    }
+  },
+  "w07|ZK2026": {
+    "paper": {
+      "url": "downloads/48539683e8a8ce05b96ce87bbcdb69070c3611aaea86dcd0d3a1fbe623937bfc.docx",
+      "name": "2026年河北省中考语文试卷.docx",
+      "sha256": "48539683e8a8ce05b96ce87bbcdb69070c3611aaea86dcd0d3a1fbe623937bfc",
+      "bytes": 419942,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/ddf362d52da7b88b4e63d0ba1eebf98b75b54e2301078a79c2caa8b8ac3da773.docx",
+      "name": "2026年河北省中考语文参考答案.docx",
+      "sha256": "ddf362d52da7b88b4e63d0ba1eebf98b75b54e2301078a79c2caa8b8ac3da773",
+      "bytes": 533849,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-28-M": {
+    "paper": {
+      "url": "downloads/674905bab556b3dd09627d54b5fa544ff3bd2bd763f2cdb37c06c33d2a07a7d0.docx",
+      "name": "2024-2025学年 石家庄二十八中 七上语文期中阶段练习（2024.11）.docx",
+      "sha256": "674905bab556b3dd09627d54b5fa544ff3bd2bd763f2cdb37c06c33d2a07a7d0",
+      "bytes": 4979999,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|24-40-M": {
+    "paper": {
+      "url": "downloads/a59859b972424f0fc9e139933ae077f64f0349e7f53e2961487b09fb75e2a8dc.docx",
+      "name": "2024-2025学年河北省石家庄四十中七年级（上）期中语文试卷.docx.docx",
+      "sha256": "a59859b972424f0fc9e139933ae077f64f0349e7f53e2961487b09fb75e2a8dc",
+      "bytes": 24620,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/21e50b272c7efbff274a69c038154e2ec2e769ce18c65ec94e306bf6dba10339.docx",
+      "name": "2024-2025学年河北省石家庄四十中七年级（上）期中语文参考答案.docx.docx",
+      "sha256": "21e50b272c7efbff274a69c038154e2ec2e769ce18c65ec94e306bf6dba10339",
+      "bytes": 142313,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-41-F": {
+    "paper": {
+      "url": "downloads/5110b11a3e7e9cf7640432804bb2febb01b6479c34be4810fee5daab49270dac.docx",
+      "name": "2024-2025学年河北省石家庄四十一中七年级（上）期末语文试卷.docx.docx",
+      "sha256": "5110b11a3e7e9cf7640432804bb2febb01b6479c34be4810fee5daab49270dac",
+      "bytes": 26687,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/3a5a916b01ba655c429626730414d4a3e179153dd81f942ad0f226b8362b8e3f.docx",
+      "name": "2024-2025学年河北省石家庄四十一中七年级（上）期末语文参考答案.docx.docx",
+      "sha256": "3a5a916b01ba655c429626730414d4a3e179153dd81f942ad0f226b8362b8e3f",
+      "bytes": 142355,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-41-Q1": {
+    "paper": {
+      "url": "downloads/ae90968c406815831939bd09c3c6faadc141e66e315b4fbfae913b657ce55f71.docx",
+      "name": "2024-2025学年河北省石家庄四十一中七年级（上）第一次月考语文试卷.docx.docx",
+      "sha256": "ae90968c406815831939bd09c3c6faadc141e66e315b4fbfae913b657ce55f71",
+      "bytes": 229510,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/6ec5ff2d1ec77fec751d133443ec249c803ca807842aea8cd7f0833bc374e64b.docx",
+      "name": "2024-2025学年河北省石家庄四十一中七年级（上）第一次月考语文参考答案.docx.docx",
+      "sha256": "6ec5ff2d1ec77fec751d133443ec249c803ca807842aea8cd7f0833bc374e64b",
+      "bytes": 342698,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-42-M": {
+    "paper": {
+      "url": "downloads/94cea86140a3297ba869eaca54edd5ee08f015d5fe11dae8a5b3cacfe0ffcd62.docx",
+      "name": "2024-2025学年河北省石家庄四十二中七年级（上）期中语文试卷.docx.docx",
+      "sha256": "94cea86140a3297ba869eaca54edd5ee08f015d5fe11dae8a5b3cacfe0ffcd62",
+      "bytes": 28659,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/304ced76c88881a7122d272e35363b0c0b3aa68e68afaabcef2ba08d84bdbaf1.docx",
+      "name": "2024-2025学年河北省石家庄四十二中七年级（上）期中语文参考答案.docx.docx",
+      "sha256": "304ced76c88881a7122d272e35363b0c0b3aa68e68afaabcef2ba08d84bdbaf1",
+      "bytes": 142795,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-81-F": {
+    "paper": {
+      "url": "downloads/bca7138c255a707d5eec26dd8ffabfc6c1002dfa812c9d5a838763a0c64ae6a6.docx",
+      "name": "2024-2025学年河北省石家庄八十一中七年级（上）期末语文试卷.docx.docx",
+      "sha256": "bca7138c255a707d5eec26dd8ffabfc6c1002dfa812c9d5a838763a0c64ae6a6",
+      "bytes": 55320,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/027a7554dd767387679cd9d402bbe8c22c245e2800e26cf6d281b37daa3107fc.docx",
+      "name": "2024-2025学年河北省石家庄八十一中七年级（上）期末语文参考答案.docx.docx",
+      "sha256": "027a7554dd767387679cd9d402bbe8c22c245e2800e26cf6d281b37daa3107fc",
+      "bytes": 168339,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-CA-M": {
+    "paper": {
+      "url": "downloads/4d5dbdade51c12898d3e30a732717eb2740f7e3d929ac3999dfa59e961c2f92b.docx",
+      "name": "2024-2025学年河北省石家庄市长安区七年级（上）月考语文试卷.docx.docx",
+      "sha256": "4d5dbdade51c12898d3e30a732717eb2740f7e3d929ac3999dfa59e961c2f92b",
+      "bytes": 67318,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/fe886daf644280e7d058b85d27c694cfcf745fc4fb63320ec880c5abc3e7ff84.docx",
+      "name": "2024-2025学年河北省石家庄市长安区七年级（上）月考语文参考答案.docx.docx",
+      "sha256": "fe886daf644280e7d058b85d27c694cfcf745fc4fb63320ec880c5abc3e7ff84",
+      "bytes": 185874,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-WGY-F": {
+    "paper": {
+      "url": "downloads/8e9a477c1a735354325fa64b8a2d48a2897561af9a13741f040864d9bd1c16c3.docx",
+      "name": "2024-2025学年河北省石家庄外国语学校七年级（上）期末语文试卷.docx.docx",
+      "sha256": "8e9a477c1a735354325fa64b8a2d48a2897561af9a13741f040864d9bd1c16c3",
+      "bytes": 126208,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|24-WJY-M": {
+    "paper": {
+      "url": "downloads/33c18a5293bb5b57e0aebfde250949537b65a64be3b04da0480283849db91ec8.docx",
+      "name": "2024-2025学年河北省石家庄外国语教育集团七年级（上）期中语文试卷.docx.docx",
+      "sha256": "33c18a5293bb5b57e0aebfde250949537b65a64be3b04da0480283849db91ec8",
+      "bytes": 426246,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/3ec7bed41ead1f5af4d0e8731f3b5f8ad08fc9c3691fed5f0b8d1254a389b35a.docx",
+      "name": "2024-2025学年河北省石家庄外国语教育集团七年级（上）期中语文参考答案.docx.docx",
+      "sha256": "3ec7bed41ead1f5af4d0e8731f3b5f8ad08fc9c3691fed5f0b8d1254a389b35a",
+      "bytes": 541818,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-XH-F": {
+    "paper": {
+      "url": "downloads/fb5dbca190d76b24db801842a9134cbbe46c2a0d2037a6e29f99fa94eb3fa9fa.docx",
+      "name": "2024-2025学年河北省石家庄市新华区七年级（上）期末语文试卷.docx.docx",
+      "sha256": "fb5dbca190d76b24db801842a9134cbbe46c2a0d2037a6e29f99fa94eb3fa9fa",
+      "bytes": 28685,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/177b43182323483a02bb9b43cce0a4e67f55a30aa5bd26a90a567be4a83625fb.docx",
+      "name": "2024-2025学年河北省石家庄市新华区七年级（上）期末语文参考答案.docx.docx",
+      "sha256": "177b43182323483a02bb9b43cce0a4e67f55a30aa5bd26a90a567be4a83625fb",
+      "bytes": 143493,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|25-22-OCT": {
+    "paper": {
+      "url": "downloads/937a6987c9477930c79fec255d49b94153af5b033f414903df3cfc53025bc670.docx",
+      "name": "2025-2026学年河北省石家庄二十二中七年级（上）月考语文试卷（10月份）.pdf.docx",
+      "sha256": "937a6987c9477930c79fec255d49b94153af5b033f414903df3cfc53025bc670",
+      "bytes": 75876,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-23-F": {
+    "paper": {
+      "url": "downloads/b5f1e0e64572da9f22a1399ef65c54f48b88712bc38c5e9d6ff71eb8ee3c397f.docx",
+      "name": "2025-2026学年河北省石家庄二十三中七年级（上）期末语文试卷.docx.docx",
+      "sha256": "b5f1e0e64572da9f22a1399ef65c54f48b88712bc38c5e9d6ff71eb8ee3c397f",
+      "bytes": 125645,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-23-SEP": {
+    "paper": {
+      "url": "downloads/0621d0b84ebb6b516dadd1e34b6c97c5a5285d87c9495e7dcfe249ad764bffde.docx",
+      "name": "2025-2026学年河北省石家庄二十三中七年级（上）月考语文试卷（9月份）.docx.docx",
+      "sha256": "0621d0b84ebb6b516dadd1e34b6c97c5a5285d87c9495e7dcfe249ad764bffde",
+      "bytes": 75732,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-28-M": {
+    "paper": {
+      "url": "downloads/34ebb33508c996c1a53b5ce26529906ecd84531adbd185b8bebd9f7740bf1397.docx",
+      "name": "28中七上语文期中考试卷20251113.pdf.docx",
+      "sha256": "34ebb33508c996c1a53b5ce26529906ecd84531adbd185b8bebd9f7740bf1397",
+      "bytes": 724621,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-28-OCT": {
+    "paper": {
+      "url": "downloads/ab65b8d540fcba6156e534777fa88646084b3cc31f0e90f48c4e3e068ea9cb47.docx",
+      "name": "2025-2026学年河北省石家庄二十八中七年级（上）月考语文试卷（10月份）.pdf.docx",
+      "sha256": "ab65b8d540fcba6156e534777fa88646084b3cc31f0e90f48c4e3e068ea9cb47",
+      "bytes": 35635,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-40-F": {
+    "paper": {
+      "url": "downloads/0006ad0928c3e89e50c2eecf426254a6c93fd1552897e52e7fe5e8feffc7ad74.docx",
+      "name": "2025-2026学年河北省石家庄四十中七年级（上）期末语文试卷_含解析.docx.docx",
+      "sha256": "0006ad0928c3e89e50c2eecf426254a6c93fd1552897e52e7fe5e8feffc7ad74",
+      "bytes": 27378,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/af84d6fc4b3c1ae891b83424c91d7e63e982908fab49a14b7c327bf674bb6202.docx",
+      "name": "2025-2026学年河北省石家庄四十中七年级（上）期末语文参考答案_含解析.docx.docx",
+      "sha256": "af84d6fc4b3c1ae891b83424c91d7e63e982908fab49a14b7c327bf674bb6202",
+      "bytes": 39981,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|25-40-M": {
+    "paper": {
+      "url": "downloads/5c55db1c5d0c43f314ca2f0f86fd5aa9109287394d3c7b6d7903585869fab3d7.docx",
+      "name": "2025-2026学年河北省石家庄四十中七年级（上）期中语文试卷.pdf.docx",
+      "sha256": "5c55db1c5d0c43f314ca2f0f86fd5aa9109287394d3c7b6d7903585869fab3d7",
+      "bytes": 75160,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-41-OCT": {
+    "paper": {
+      "url": "downloads/cc3cb69456a4743974bd69a896cab0ee8326fc5bd122b10b991526786965d445.docx",
+      "name": "2025-2026学年 石家庄四十一中 七上10月月考语文试卷.docx",
+      "sha256": "cc3cb69456a4743974bd69a896cab0ee8326fc5bd122b10b991526786965d445",
+      "bytes": 436013,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/39fc6159bc6a30f966506a28bf1a5709af36a5bf76e3f694c5bb4476ced3c9d4.docx",
+      "name": "2025-2026学年 石家庄四十一中 七上10月月考语文参考答案.docx",
+      "sha256": "39fc6159bc6a30f966506a28bf1a5709af36a5bf76e3f694c5bb4476ced3c9d4",
+      "bytes": 40830,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|25-41G-M": {
+    "paper": {
+      "url": "downloads/7be91aebacf1a3311bded30178fb95656bc0e793bcc0c11b9788912b37b674db.docx",
+      "name": "2025-2026学年河北省石家庄四十一中教育集团七年级（上）期中语文试卷.docx.docx",
+      "sha256": "7be91aebacf1a3311bded30178fb95656bc0e793bcc0c11b9788912b37b674db",
+      "bytes": 30478,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-42-M": {
+    "paper": {
+      "url": "downloads/9736cc5405b3649126b8d0c1aca63edaec32567773034cf9a3dd7558da463f08.docx",
+      "name": "2025-2026学年河北省石家庄四十二中七年级（上）期中语文试卷.docx.docx",
+      "sha256": "9736cc5405b3649126b8d0c1aca63edaec32567773034cf9a3dd7558da463f08",
+      "bytes": 209924,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-81-F": {
+    "paper": {
+      "url": "downloads/9ff2e832540c8a7fd570d934aedb0c457678111faa15902bbf21c2378c7806b3.docx",
+      "name": "2025-2026学年河北省石家庄八十一中七年级（上）期末语文试卷_含解析.docx.docx",
+      "sha256": "9ff2e832540c8a7fd570d934aedb0c457678111faa15902bbf21c2378c7806b3",
+      "bytes": 28550,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/341ca214f9853babe130a4f391c1ea6714dcd9e426e83b37b07cbbd260cb2bb9.docx",
+      "name": "2025-2026学年河北省石家庄八十一中七年级（上）期末语文参考答案_含解析.docx.docx",
+      "sha256": "341ca214f9853babe130a4f391c1ea6714dcd9e426e83b37b07cbbd260cb2bb9",
+      "bytes": 41267,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|25-81-OCT": {
+    "paper": {
+      "url": "downloads/8f015fec4a0cf4f5ea1daddd6f160be7f2e3f54b18f0c4457b37d64022619eb1.docx",
+      "name": "81中25-26七上10月考语文.pdf.docx",
+      "sha256": "8f015fec4a0cf4f5ea1daddd6f160be7f2e3f54b18f0c4457b37d64022619eb1",
+      "bytes": 76432,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-CA-M": {
+    "paper": {
+      "url": "downloads/acd0c4bf2ca39da187da7277310c4636393e9d571da46277dbc4b8b7fd6cf243.docx",
+      "name": "河北省石家庄长安区2025-2026学年七年级上学期期中考试语文试卷.pdf.docx",
+      "sha256": "acd0c4bf2ca39da187da7277310c4636393e9d571da46277dbc4b8b7fd6cf243",
+      "bytes": 76290,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/eda6b0fe0411e0de13f6c2ea8917bd9e8dcd028534d3b352da800ca25be1e89e.docx",
+      "name": "河北省石家庄长安区2025-2026学年七年级上学期期中考试语文参考答案.pdf.docx",
+      "sha256": "eda6b0fe0411e0de13f6c2ea8917bd9e8dcd028534d3b352da800ca25be1e89e",
+      "bytes": 73877,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|25-HL-Q1": {
+    "paper": {
+      "url": "downloads/ab57db484a9d6e80878b0c22aeb42c09d3e94a506d54465be3239c0c2270e307.docx",
+      "name": "2025-2026学年河北省石家庄市翰林学校七年级（上）第一次月考语文试卷.doc.docx",
+      "sha256": "ab57db484a9d6e80878b0c22aeb42c09d3e94a506d54465be3239c0c2270e307",
+      "bytes": 777208,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/1b14b3ceac9e3625bdfe28807629709b287092b87812a521826ed6c7e9d64471.docx",
+      "name": "2025-2026学年河北省石家庄市翰林学校七年级（上）第一次月考语文参考答案.doc.docx",
+      "sha256": "1b14b3ceac9e3625bdfe28807629709b287092b87812a521826ed6c7e9d64471",
+      "bytes": 98604,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|25-WGY-M": {
+    "paper": {
+      "url": "downloads/f1f195e2c9b55e8af7177ebe4c267a018a968230cdfb5493dd932f4a672fe913.docx",
+      "name": "2025-2026学年河北省石家庄外国语学校七年级（上）期中语文试卷.docx.docx",
+      "sha256": "f1f195e2c9b55e8af7177ebe4c267a018a968230cdfb5493dd932f4a672fe913",
+      "bytes": 179496,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-WGY-OCT": {
+    "paper": {
+      "url": "downloads/dfa2b5299ed596a05c496b90796f87fbbf75518ba0da1ac5bda2b13774e01b30.docx",
+      "name": "2025-2026学年河北省石家庄外国语学校七年级（上）月考语文试卷（10月份）.docx.docx",
+      "sha256": "dfa2b5299ed596a05c496b90796f87fbbf75518ba0da1ac5bda2b13774e01b30",
+      "bytes": 26135,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|25-XH-F": {
+    "paper": {
+      "url": "downloads/5e4c61038c3e5b4fd4253b82f2cc2f63fbea395ae18ef319b8cf1cb143958f6f.docx",
+      "name": "2025-2026学年河北省石家庄市新华区七年级（上）期末语文试卷.pdf.docx",
+      "sha256": "5e4c61038c3e5b4fd4253b82f2cc2f63fbea395ae18ef319b8cf1cb143958f6f",
+      "bytes": 75410,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/de3d9db2474b0857d73931af0cd2847ca689ebe1953512924bd0023b3c8f765c.docx",
+      "name": "2025-2026学年河北省石家庄市新华区七年级（上）期末语文参考答案.pdf.docx",
+      "sha256": "de3d9db2474b0857d73931af0cd2847ca689ebe1953512924bd0023b3c8f765c",
+      "bytes": 42764,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|F01": {
+    "paper": {
+      "url": "downloads/7517e5711a2d0b91485a3ec5ad85ff4520a76fddf73915135cd1815986797e1c.docx",
+      "name": "精品解析：河北省石家庄外国语学校2024-2025学年七年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "7517e5711a2d0b91485a3ec5ad85ff4520a76fddf73915135cd1815986797e1c",
+      "bytes": 508068,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/6385ea9f25c25398c658c16dbbcf4b97de2a0e371350341ccb97a0a0b604be44.docx",
+      "name": "精品解析：河北省石家庄外国语学校2024-2025学年七年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "6385ea9f25c25398c658c16dbbcf4b97de2a0e371350341ccb97a0a0b604be44",
+      "bytes": 551456,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|F02": {
+    "paper": {
+      "url": "downloads/57a0750c4290d9f690addea45efb3168edc11ab356b49e06f2bf4784d7209778.docx",
+      "name": "扫描件_七年级语文(.pdf.docx",
+      "sha256": "57a0750c4290d9f690addea45efb3168edc11ab356b49e06f2bf4784d7209778",
+      "bytes": 784113,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/c6a8b69a88c8158b93e4a06cb84c513c9deeb9ba6e502973669b80dfeefca2f0.docx",
+      "name": "扫描件_七年级语文(.pdf.docx",
+      "sha256": "c6a8b69a88c8158b93e4a06cb84c513c9deeb9ba6e502973669b80dfeefca2f0",
+      "bytes": 242243,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|F03": {
+    "paper": {
+      "url": "downloads/3ca05493c0b41f553eb8dc0d50aaa348bcbed010666c0092703717a2ddb47314.docx",
+      "name": "精品解析：河北省石家庄市长安区2024-2025学年七年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "3ca05493c0b41f553eb8dc0d50aaa348bcbed010666c0092703717a2ddb47314",
+      "bytes": 123273,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/f77103f5510b5f56592e215f836b5e8e8fd4f8e839a817a4a1fe0b13ba17d0c0.docx",
+      "name": "精品解析：河北省石家庄市长安区2024-2025学年七年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "f77103f5510b5f56592e215f836b5e8e8fd4f8e839a817a4a1fe0b13ba17d0c0",
+      "bytes": 154119,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|F04": {
+    "paper": {
+      "url": "downloads/a32951302f814687be525da6b5aea5dadbf9cbecbc59d9ec626295e7b452927c.docx",
+      "name": "精品解析：河北省石家庄桥西区2024-2025学年七年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "a32951302f814687be525da6b5aea5dadbf9cbecbc59d9ec626295e7b452927c",
+      "bytes": 31414,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/f0235be019e80cab7b8e28e0184630c5f3ae0d0bc4800e441396db9ddb9307db.docx",
+      "name": "精品解析：河北省石家庄桥西区2024-2025学年七年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "f0235be019e80cab7b8e28e0184630c5f3ae0d0bc4800e441396db9ddb9307db",
+      "bytes": 75932,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|F05": {
+    "paper": {
+      "url": "downloads/866379656f550bb127e0845c4d8a078cffdbfc0cbefc008ce749c8508d294705.docx",
+      "name": "2025-2026学年河北省石家庄市桥西区七年级（下）期末语文试卷.docx.docx",
+      "sha256": "866379656f550bb127e0845c4d8a078cffdbfc0cbefc008ce749c8508d294705",
+      "bytes": 29570,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/1d50d10844fe6ec8aeabdc9bcd23c4cd05187c48b56ea1050217a1642e570b73.docx",
+      "name": "2025-2026学年河北省石家庄市桥西区七年级（下）期末语文参考答案.docx.docx",
+      "sha256": "1d50d10844fe6ec8aeabdc9bcd23c4cd05187c48b56ea1050217a1642e570b73",
+      "bytes": 153810,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|F06": {
+    "paper": {
+      "url": "downloads/a5f72503d9fdc133ce04159e2295cb866c8ba02242b1df2372f65fe11aae5ec8.docx",
+      "name": "【试卷】河北省石家庄市第四十中学2025-2026学年七年级下学期6月期末语文试题.docx.docx",
+      "sha256": "a5f72503d9fdc133ce04159e2295cb866c8ba02242b1df2372f65fe11aae5ec8",
+      "bytes": 134973,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/e3938a412bcb120b2ec3c9bbd264405e69618a7468a8369cd22216b183c5c11d.docx",
+      "name": "【参考答案】河北省石家庄市第四十中学2025-2026学年七年级下学期6月期末语文试题.docx.docx",
+      "sha256": "e3938a412bcb120b2ec3c9bbd264405e69618a7468a8369cd22216b183c5c11d",
+      "bytes": 39843,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|F07": {
+    "paper": {
+      "url": "downloads/2629c47f202533dd05076c7b77a48171862d1e67dd5fec234bbf10ead0a16af4.docx",
+      "name": "【试卷】河北石家庄市第二十三中学2025-2026学年七年级下学期期末语文作业质量检测.docx.docx",
+      "sha256": "2629c47f202533dd05076c7b77a48171862d1e67dd5fec234bbf10ead0a16af4",
+      "bytes": 35341,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/a113765b65bdf1b1eec359cc3c1e974317d96bbcc3db3b1449fbf1b3d4ee84bd.docx",
+      "name": "【参考答案】河北石家庄市第二十三中学2025-2026学年七年级下学期期末语文作业质量检测.docx.docx",
+      "sha256": "a113765b65bdf1b1eec359cc3c1e974317d96bbcc3db3b1449fbf1b3d4ee84bd",
+      "bytes": 29772,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|F08": {
+    "paper": {
+      "url": "downloads/e8e2a2180ee27677881996ec44bf37395e024646510279f9d103e47ac3e95214.docx",
+      "name": "精品解析：河北石家庄外国语教育集团2025-2026学年七年级下学期期末语文试卷（原卷版）.docx.docx",
+      "sha256": "e8e2a2180ee27677881996ec44bf37395e024646510279f9d103e47ac3e95214",
+      "bytes": 634901,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/540c0b6e6485ae34b55d98c979fa97ac3967f247849b9afde4bdcdeb246e8148.docx",
+      "name": "精品解析：河北石家庄外国语教育集团2025-2026学年七年级下学期期末语文参考答案（原卷版）.docx.docx",
+      "sha256": "540c0b6e6485ae34b55d98c979fa97ac3967f247849b9afde4bdcdeb246e8148",
+      "bytes": 676060,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M01": {
+    "paper": {
+      "url": "downloads/6b798f9eddd543f8674dfbc28a453473aa61e8856e26306353bd692a2d0ec56c.docx",
+      "name": "精品解析：河北省石家庄外国语学校2024-2025学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "6b798f9eddd543f8674dfbc28a453473aa61e8856e26306353bd692a2d0ec56c",
+      "bytes": 1154629,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/193c5db36dc920405eadc26291c49c4e4d0fffe1bbfb4c94d34b214bd756dc0c.docx",
+      "name": "精品解析：河北省石家庄外国语学校2024-2025学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "193c5db36dc920405eadc26291c49c4e4d0fffe1bbfb4c94d34b214bd756dc0c",
+      "bytes": 1162384,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M02": {
+    "paper": {
+      "url": "downloads/9c86757fdf775c1edd977bb6f2808f60ccb621ebfb35a084db1c63f3d470c865.docx",
+      "name": "精品解析：河北省石家庄第四十一中学2024-2025学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "9c86757fdf775c1edd977bb6f2808f60ccb621ebfb35a084db1c63f3d470c865",
+      "bytes": 100527,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/11a080b2ccd974f5d59e6f7111e368ca93ddaa0a5ef07d3819f459a55dff92d5.docx",
+      "name": "精品解析：河北省石家庄第四十一中学2024-2025学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "11a080b2ccd974f5d59e6f7111e368ca93ddaa0a5ef07d3819f459a55dff92d5",
+      "bytes": 146027,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M03": {
+    "paper": {
+      "url": "downloads/cb00209660b878a8f80e3350b7479501b6bfd6c7303b68c116dc99b8bae816a9.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2024-2025学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "cb00209660b878a8f80e3350b7479501b6bfd6c7303b68c116dc99b8bae816a9",
+      "bytes": 30081,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/0683f75514f4bd7002c200eb0c7f74074eae699fafcf178133387a4a613409a5.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2024-2025学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "0683f75514f4bd7002c200eb0c7f74074eae699fafcf178133387a4a613409a5",
+      "bytes": 71460,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M04": {
+    "paper": {
+      "url": "downloads/dd9ff24402e46ba3925f614c56d79298e9497eb4dcae736aa22fc6cef2888ce8.docx",
+      "name": "河北省石家庄市栾城区石家庄市第四十八中学2024-2025学年七年级下学期4月期中考试语文试题.pdf.docx",
+      "sha256": "dd9ff24402e46ba3925f614c56d79298e9497eb4dcae736aa22fc6cef2888ce8",
+      "bytes": 70264,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/11c634b16cca10531f2624c18ffcdc1dc83a9fc3d56d8796ec0bb8ca6b908a59.docx",
+      "name": "河北省石家庄市栾城区石家庄市第四十八中学2024-2025学年七年级下学期4月期中考试语文试题.pdf.docx",
+      "sha256": "11c634b16cca10531f2624c18ffcdc1dc83a9fc3d56d8796ec0bb8ca6b908a59",
+      "bytes": 44049,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M05": {
+    "paper": {
+      "url": "downloads/0f31e3433302545317f87e0ef76247d519b364aaa2c59c9b86bfe0664bf2419a.docx",
+      "name": "精品解析：河北省石家庄市第四十二中学2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "0f31e3433302545317f87e0ef76247d519b364aaa2c59c9b86bfe0664bf2419a",
+      "bytes": 30084,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/36b48245b74faf8779f727c0b9dcd9d14807c33148cffc07bbee7c345666ad3c.docx",
+      "name": "精品解析：河北省石家庄市第四十二中学2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "36b48245b74faf8779f727c0b9dcd9d14807c33148cffc07bbee7c345666ad3c",
+      "bytes": 68670,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M06": {
+    "paper": {
+      "url": "downloads/84b7e30ebc06eb929bf0515e63321af541620fff756bd0fcf761802c6285474c.docx",
+      "name": "精品解析：河北石家庄外国语学校2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "84b7e30ebc06eb929bf0515e63321af541620fff756bd0fcf761802c6285474c",
+      "bytes": 165045,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/621504de28eb96557753e2886b0282781f86308f93cf1ed7efc248c70655d769.docx",
+      "name": "精品解析：河北石家庄外国语学校2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "621504de28eb96557753e2886b0282781f86308f93cf1ed7efc248c70655d769",
+      "bytes": 198099,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M07": {
+    "paper": {
+      "url": "downloads/cbe7ff62ae769b553f2115f0b369e6d247687f3140f951f20bc8035f54c62734.docx",
+      "name": "精品解析：河北省石家庄市第四十一中学2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "cbe7ff62ae769b553f2115f0b369e6d247687f3140f951f20bc8035f54c62734",
+      "bytes": 93855,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/32800a2e8f1b06977071157ba2d9a7dc3440a5eeafabfa7307fb98b61057d2e7.docx",
+      "name": "精品解析：河北省石家庄市第四十一中学2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "32800a2e8f1b06977071157ba2d9a7dc3440a5eeafabfa7307fb98b61057d2e7",
+      "bytes": 133469,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M08": {
+    "paper": {
+      "url": "downloads/9699984aaf2e14aecdda79ae8035fa33b8658f4da54a112dbbd41ad9cf104fb1.docx",
+      "name": "精品解析：河北石家庄市第八十一中学2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "9699984aaf2e14aecdda79ae8035fa33b8658f4da54a112dbbd41ad9cf104fb1",
+      "bytes": 29919,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/15ba3955f645e794b5022e413a0fd52c4105a7d4f9f31c7e92946a2ff22bdc43.docx",
+      "name": "精品解析：河北石家庄市第八十一中学2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "15ba3955f645e794b5022e413a0fd52c4105a7d4f9f31c7e92946a2ff22bdc43",
+      "bytes": 72167,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|M09": {
+    "paper": {
+      "url": "downloads/578cf815645e6b9f6b6fe643392ee7cde0de6082520514b2c451511600b2c064.docx",
+      "name": "精品解析：河北省石家庄第二十三中学2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "578cf815645e6b9f6b6fe643392ee7cde0de6082520514b2c451511600b2c064",
+      "bytes": 30956,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/beb1c9e59b3bd553eba313b84736c8eb87218ea7aa8b3ec8e1b99a9a6d4a515f.docx",
+      "name": "精品解析：河北省石家庄第二十三中学2025-2026学年七年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "beb1c9e59b3bd553eba313b84736c8eb87218ea7aa8b3ec8e1b99a9a6d4a515f",
+      "bytes": 71741,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|F01": {
+    "paper": {
+      "url": "downloads/0e8eaaf89fd241d63bb0e6e46b8ea943516a4eb13ad619ed05ea6c2a87cf353d.docx",
+      "name": "2024-2025学年河北省石家庄市新华区九年级（上）期末语文试卷.docx.docx",
+      "sha256": "0e8eaaf89fd241d63bb0e6e46b8ea943516a4eb13ad619ed05ea6c2a87cf353d",
+      "bytes": 31122,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/b180b94fd97b596dd65c6dd1ff7cd3403f48ef8786edbc6f3a76cd26b6da52cf.docx",
+      "name": "2024-2025学年河北省石家庄市新华区九年级（上）期末语文参考答案.docx.docx",
+      "sha256": "b180b94fd97b596dd65c6dd1ff7cd3403f48ef8786edbc6f3a76cd26b6da52cf",
+      "bytes": 158210,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|F02": {
+    "paper": {
+      "url": "downloads/6ee83de45897faec033946d28bb6916f5b0070b3d4e984381b900d91e787ad6b.docx",
+      "name": "2024-2025学年河北省石家庄市长安区九年级（上）期末语文试卷.docx.docx",
+      "sha256": "6ee83de45897faec033946d28bb6916f5b0070b3d4e984381b900d91e787ad6b",
+      "bytes": 248613,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/826c4683b58cc043fa8f658b3231ded052475f3d3344fc32005b3284f6e3fc34.docx",
+      "name": "2024-2025学年河北省石家庄市长安区九年级（上）期末语文参考答案.docx.docx",
+      "sha256": "826c4683b58cc043fa8f658b3231ded052475f3d3344fc32005b3284f6e3fc34",
+      "bytes": 589102,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|F03": {
+    "paper": {
+      "url": "downloads/571e08ec013cad6ad8cfb817f68d8853718ee814bda666b8c758b244013dfede.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2024-2025学年九年级上学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "571e08ec013cad6ad8cfb817f68d8853718ee814bda666b8c758b244013dfede",
+      "bytes": 29376,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/1669121bfa22e1e3f5ee791b7ea04360a55197b48bce1c41a5c24ae256c5c050.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2024-2025学年九年级上学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "1669121bfa22e1e3f5ee791b7ea04360a55197b48bce1c41a5c24ae256c5c050",
+      "bytes": 71552,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|F04": {
+    "paper": {
+      "url": "downloads/dcded05775b1c8f1e6ac3b59e5592183c9c19ff33ffb5de562a4107cc0c2f5e8.docx",
+      "name": "2025-2026学年河北省石家庄市桥西区九年级（上）期末语文试卷.docx.docx",
+      "sha256": "dcded05775b1c8f1e6ac3b59e5592183c9c19ff33ffb5de562a4107cc0c2f5e8",
+      "bytes": 154773,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/df4bb1bafa92053cf506b3767c9811ea1210b522d6321489add7b38bba06ec76.docx",
+      "name": "2025-2026学年河北省石家庄市桥西区九年级（上）期末语文参考答案.docx.docx",
+      "sha256": "df4bb1bafa92053cf506b3767c9811ea1210b522d6321489add7b38bba06ec76",
+      "bytes": 401088,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|F05": {
+    "paper": {
+      "url": "downloads/f54b41dc5c5d3f116ee74580f7fd5dbf428558eb2fbdca05e49d82fb74ab5b78.docx",
+      "name": "精品解析：河北省石家庄市长安区2025-2026学年九年级上学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "f54b41dc5c5d3f116ee74580f7fd5dbf428558eb2fbdca05e49d82fb74ab5b78",
+      "bytes": 34167,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/61c2ba060a7dbd34590a9b24ecdad4c93045dad80a51224bc0f95e719986179a.docx",
+      "name": "精品解析：河北省石家庄市长安区2025-2026学年九年级上学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "61c2ba060a7dbd34590a9b24ecdad4c93045dad80a51224bc0f95e719986179a",
+      "bytes": 78326,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|F06": {
+    "paper": {
+      "url": "downloads/3f2289fc2ba87efffb99f6608899a0d2ac5411797fc8f1b98b560cdbb64dbde6.docx",
+      "name": "河北石家庄新华区2025—2026学年上学期期末九年级语文质量检测.pdf.docx",
+      "sha256": "3f2289fc2ba87efffb99f6608899a0d2ac5411797fc8f1b98b560cdbb64dbde6",
+      "bytes": 80460,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/17c0a8d99cb75fb122ad4a5ce6a531fbb60e3e6e090910d6f9a0a4577b989d0e.docx",
+      "name": "河北石家庄新华区2025—2026学年上学期期末九年级语文质量检测.pdf.docx",
+      "sha256": "17c0a8d99cb75fb122ad4a5ce6a531fbb60e3e6e090910d6f9a0a4577b989d0e",
+      "bytes": 43746,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|F07": {
+    "paper": {
+      "url": "downloads/7511ddf30098eec86906d8c38bfb767f70ce2cf111d6d66c08bacc6384967a82.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2025-2026学年九年级上学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "7511ddf30098eec86906d8c38bfb767f70ce2cf111d6d66c08bacc6384967a82",
+      "bytes": 34557,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/502002d177118754622e7d98e1471bf08d2f2c691656d0f862117a9a305a76c4.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2025-2026学年九年级上学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "502002d177118754622e7d98e1471bf08d2f2c691656d0f862117a9a305a76c4",
+      "bytes": 79251,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|M01": {
+    "paper": {
+      "url": "downloads/b87aef84b5c43aeea1aebbb8b82bff7305ce875ee0431cb1074378532cb4aa57.docx",
+      "name": "2024-2025学年河北省石家庄四十中九年级（上）期中语文试卷.docx.docx",
+      "sha256": "b87aef84b5c43aeea1aebbb8b82bff7305ce875ee0431cb1074378532cb4aa57",
+      "bytes": 29772,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/3b3c873c1cf9dfdb1425cb9fe44ef09181bf72c0fceae75ea71295c21566c4b0.docx",
+      "name": "2024-2025学年河北省石家庄四十中九年级（上）期中语文参考答案.docx.docx",
+      "sha256": "3b3c873c1cf9dfdb1425cb9fe44ef09181bf72c0fceae75ea71295c21566c4b0",
+      "bytes": 153835,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|M02": {
+    "paper": {
+      "url": "downloads/c8d0cb0c2545ab3c0ee3d42c68c0173ae6038b50ad1882f2a9b15c402043e6a5.docx",
+      "name": "2024-2025学年河北省石家庄四十一中教育集团九年级（上）期中语文试卷.docx.docx",
+      "sha256": "c8d0cb0c2545ab3c0ee3d42c68c0173ae6038b50ad1882f2a9b15c402043e6a5",
+      "bytes": 30679,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/5d16c80050d855645a26490557a91b75080b12d31a653986215eeb4c2c52b34b.docx",
+      "name": "2024-2025学年河北省石家庄四十一中教育集团九年级（上）期中语文参考答案.docx.docx",
+      "sha256": "5d16c80050d855645a26490557a91b75080b12d31a653986215eeb4c2c52b34b",
+      "bytes": 157707,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|M03": {
+    "paper": {
+      "url": "downloads/c3166bea3942a1104a9420c9aa0857f01ea5e8a910d5c84b108b48a15760bbb2.docx",
+      "name": "2024-2025学年河北省石家庄二十三中九年级（上）期中语文试卷.docx.docx",
+      "sha256": "c3166bea3942a1104a9420c9aa0857f01ea5e8a910d5c84b108b48a15760bbb2",
+      "bytes": 33189,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/f87720ec5f0bb4d5213c009a7a3e91c5b46c6587aeb75ccb78488698413746ab.docx",
+      "name": "2024-2025学年河北省石家庄二十三中九年级（上）期中语文参考答案.docx.docx",
+      "sha256": "f87720ec5f0bb4d5213c009a7a3e91c5b46c6587aeb75ccb78488698413746ab",
+      "bytes": 159488,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|M04": {
+    "paper": {
+      "url": "downloads/8b565a540fab90fe4931765efb6faf92b3c01f375097beff305f38ba4f9bba80.docx",
+      "name": "2025-2026学年河北省石家庄四十二中教育集团九年级（上）期中语文试卷.docx.docx",
+      "sha256": "8b565a540fab90fe4931765efb6faf92b3c01f375097beff305f38ba4f9bba80",
+      "bytes": 32305,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/394327ac3094a0013fab1351a05a2d76af2a94830fc9c262b100bdcd06132484.docx",
+      "name": "2025-2026学年河北省石家庄四十二中教育集团九年级（上）期中语文参考答案.docx.docx",
+      "sha256": "394327ac3094a0013fab1351a05a2d76af2a94830fc9c262b100bdcd06132484",
+      "bytes": 161672,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|M05": {
+    "paper": {
+      "url": "downloads/69460e3c86bb6cfb4c29790eab70b8b6eabb4db6f50e8e4e077cfd10ec4c9984.docx",
+      "name": "精品解析：河北省石家庄第四十一中学2025-2026学年九年级上学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "69460e3c86bb6cfb4c29790eab70b8b6eabb4db6f50e8e4e077cfd10ec4c9984",
+      "bytes": 436199,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/07411e52fcc01efc9a2d032dc32f8ce20b281a1e00ef3ea2d87d7772b585def3.docx",
+      "name": "精品解析：河北省石家庄第四十一中学2025-2026学年九年级上学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "07411e52fcc01efc9a2d032dc32f8ce20b281a1e00ef3ea2d87d7772b585def3",
+      "bytes": 481657,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|M06": {
+    "paper": {
+      "url": "downloads/f1c1914445e27c170498825f9c33bc8b8e296577a66e4f94390cf9e458723198.docx",
+      "name": "精品解析：河北省石家庄外国语学校2025-2026学年九年级上学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "f1c1914445e27c170498825f9c33bc8b8e296577a66e4f94390cf9e458723198",
+      "bytes": 66549,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/ddc636c8829fe48db9cf0df02406138c7fb98b6a0d4046e1cf8c8cd514639541.docx",
+      "name": "精品解析：河北省石家庄外国语学校2025-2026学年九年级上学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "ddc636c8829fe48db9cf0df02406138c7fb98b6a0d4046e1cf8c8cd514639541",
+      "bytes": 116809,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|M07": {
+    "paper": {
+      "url": "downloads/2e2a7720576bb2064a306f26a54cba92242b4454c9b5fbd4f575dd59ef43f8d1.docx",
+      "name": "精品解析：河北省石家庄市长安区2025-2026学年九年级上学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "2e2a7720576bb2064a306f26a54cba92242b4454c9b5fbd4f575dd59ef43f8d1",
+      "bytes": 32445,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/ffefda7c53ce55686261e7a439ed34da990ede2c82507fa3deb2c510246f86d4.docx",
+      "name": "精品解析：河北省石家庄市长安区2025-2026学年九年级上学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "ffefda7c53ce55686261e7a439ed34da990ede2c82507fa3deb2c510246f86d4",
+      "bytes": 70491,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|F01": {
+    "paper": {
+      "url": "downloads/474ebaaee546ec6d7b644b0a2e2b7b21433a343f6f8f30a8bb5cc1f08df60668.docx",
+      "name": "2024-2025学年河北省石家庄二十三中八年级（上）期末语文试卷.docx.docx",
+      "sha256": "474ebaaee546ec6d7b644b0a2e2b7b21433a343f6f8f30a8bb5cc1f08df60668",
+      "bytes": 26432,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/07e49a3b88831fb9c1271d8a6cf8b9b9dc381bcb9a084558798725525f9dfcee.docx",
+      "name": "2024-2025学年河北省石家庄二十三中八年级（上）期末语文参考答案.docx.docx",
+      "sha256": "07e49a3b88831fb9c1271d8a6cf8b9b9dc381bcb9a084558798725525f9dfcee",
+      "bytes": 143768,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|F02": {
+    "paper": {
+      "url": "downloads/0c67e2a9227ed66626b265352799c2dc69cad3292307cb415603eda33f603741.docx",
+      "name": "2024-2025学年河北省石家庄外国语教育集团八年级（上）期末语文试卷.docx.docx",
+      "sha256": "0c67e2a9227ed66626b265352799c2dc69cad3292307cb415603eda33f603741",
+      "bytes": 52270,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/a3602380b6833878d722cdac520a3854a5758e4a72d9af5a1538f9c139361316.docx",
+      "name": "2024-2025学年河北省石家庄外国语教育集团八年级（上）期末语文参考答案.docx.docx",
+      "sha256": "a3602380b6833878d722cdac520a3854a5758e4a72d9af5a1538f9c139361316",
+      "bytes": 162748,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|F03": {
+    "paper": {
+      "url": "downloads/1a65e7243bb2142d6bb729f5ec383829a813cbec442718fc4fe9381843b84e04.docx",
+      "name": "2024-2025学年河北省石家庄市新华区八年级（上）期末语文试卷.docx.docx",
+      "sha256": "1a65e7243bb2142d6bb729f5ec383829a813cbec442718fc4fe9381843b84e04",
+      "bytes": 31062,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/3a73aec303f8415b3baa5c35657f41ed0c75491ac5beb7ac8b6d9f40d6a32efb.docx",
+      "name": "2024-2025学年河北省石家庄市新华区八年级（上）期末语文参考答案.docx.docx",
+      "sha256": "3a73aec303f8415b3baa5c35657f41ed0c75491ac5beb7ac8b6d9f40d6a32efb",
+      "bytes": 144574,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|F04": {
+    "paper": {
+      "url": "downloads/4e8ce24575c4ccc5736d3462dd4428a5002316c10472c05aee62b8043fdc1c2a.docx",
+      "name": "2025-2026学年河北省石家庄外国语教育集团八年级（上）期末语文试卷.docx.docx",
+      "sha256": "4e8ce24575c4ccc5736d3462dd4428a5002316c10472c05aee62b8043fdc1c2a",
+      "bytes": 55476,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/d1f9f7e1e9877d7383df170d1a5ae8eb79d58cb4aa751e89bec465feb702b270.docx",
+      "name": "2025-2026学年河北省石家庄外国语教育集团八年级（上）期末语文参考答案.docx.docx",
+      "sha256": "d1f9f7e1e9877d7383df170d1a5ae8eb79d58cb4aa751e89bec465feb702b270",
+      "bytes": 167722,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|F05": {
+    "paper": {
+      "url": "downloads/b24b27adf3357c83c4ccfa0652d56a2a6d84c653592eddfef960d4b4eb8b3c1a.docx",
+      "name": "2025-2026学年河北省石家庄市新华区八年级（上）期末语文试卷.pdf.docx",
+      "sha256": "b24b27adf3357c83c4ccfa0652d56a2a6d84c653592eddfef960d4b4eb8b3c1a",
+      "bytes": 77325,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/beee5a45b97662bada6a13123fe3cdb6dda2ed7b5d3c2e71e7bb9c65d56297fa.docx",
+      "name": "2025-2026学年河北省石家庄市新华区八年级（上）期末语文参考答案.pdf.docx",
+      "sha256": "beee5a45b97662bada6a13123fe3cdb6dda2ed7b5d3c2e71e7bb9c65d56297fa",
+      "bytes": 43895,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|F06": {
+    "paper": {
+      "url": "downloads/d57a3a0a03c76bfd8d57e5ca5c0a478f3ec6f806b88fae345abd3f6715fc927f.docx",
+      "name": "2025-2026学年河北省石家庄市桥西区八年级（上）期末语文试卷.docx.docx",
+      "sha256": "d57a3a0a03c76bfd8d57e5ca5c0a478f3ec6f806b88fae345abd3f6715fc927f",
+      "bytes": 399721,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/714a94c47b8f4d22dfc6b6c782ec27e5f14df1f64b95c00337a78764f25f42e4.docx",
+      "name": "2025-2026学年河北省石家庄市桥西区八年级（上）期末语文参考答案.docx.docx",
+      "sha256": "714a94c47b8f4d22dfc6b6c782ec27e5f14df1f64b95c00337a78764f25f42e4",
+      "bytes": 513491,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|F07": {
+    "paper": {
+      "url": "downloads/c7da6980468f6f10ec000ffb3e48cd219c966999d117af3300d029a7ad2e7fcc.docx",
+      "name": "2025-2026学年河北省石家庄市长安区八年级（上）期末语文试卷.docx.docx",
+      "sha256": "c7da6980468f6f10ec000ffb3e48cd219c966999d117af3300d029a7ad2e7fcc",
+      "bytes": 124204,
+      "format": "A3横向双栏"
+    }
+  },
+  "八上|T01": {
+    "paper": {
+      "url": "downloads/0b2cf535759d347f22676a5044a399c18695aee660e90433a7052d75fdcff86f.docx",
+      "name": "2024-2025学年河北省石家庄四十一中教育集团八年级（上）期中语文试卷.docx.docx",
+      "sha256": "0b2cf535759d347f22676a5044a399c18695aee660e90433a7052d75fdcff86f",
+      "bytes": 95192,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/2e003db7f0a454fddc922ed578b0bad92f6df444ed2db55ee1d198174d3c8909.docx",
+      "name": "2024-2025学年河北省石家庄四十一中教育集团八年级（上）期中语文参考答案.docx.docx",
+      "sha256": "2e003db7f0a454fddc922ed578b0bad92f6df444ed2db55ee1d198174d3c8909",
+      "bytes": 207954,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|T02": {
+    "paper": {
+      "url": "downloads/74f90597fd9dc7a80bfe7b3dd37e51d21fbe8c7863c47f607e77aa4595159547.docx",
+      "name": "2024-2025学年河北省石家庄四十中八年级（上）期中语文试卷.docx.docx",
+      "sha256": "74f90597fd9dc7a80bfe7b3dd37e51d21fbe8c7863c47f607e77aa4595159547",
+      "bytes": 28291,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/3ecd0d8ddb39759f67afbf9e629e21b0efbf64c3d9f1a6717c56d967ca71a9f7.docx",
+      "name": "2024-2025学年河北省石家庄四十中八年级（上）期中语文参考答案.docx.docx",
+      "sha256": "3ecd0d8ddb39759f67afbf9e629e21b0efbf64c3d9f1a6717c56d967ca71a9f7",
+      "bytes": 144686,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|T03": {
+    "paper": {
+      "url": "downloads/c6c03259bd268c6c3f9bc17770363ca09c80666696b280a683e7f3342de54fc3.docx",
+      "name": "2024-2025学年河北省石家庄四十二中八年级（上）期中语文试卷.docx.docx",
+      "sha256": "c6c03259bd268c6c3f9bc17770363ca09c80666696b280a683e7f3342de54fc3",
+      "bytes": 29571,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/48b92f2fc1e997948467787f2c6f2f9c47b2fc0810c7cfd7f935d4bfb40fd940.docx",
+      "name": "2024-2025学年河北省石家庄四十二中八年级（上）期中语文参考答案.docx.docx",
+      "sha256": "48b92f2fc1e997948467787f2c6f2f9c47b2fc0810c7cfd7f935d4bfb40fd940",
+      "bytes": 142424,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|T04": {
+    "paper": {
+      "url": "downloads/c3050d763fff7e15bebe989874f16ae699e316ad2087b00789ce555f4779f064.docx",
+      "name": "2024-2025学年河北省石家庄市裕华区八年级（上）期中语文试卷.docx.docx",
+      "sha256": "c3050d763fff7e15bebe989874f16ae699e316ad2087b00789ce555f4779f064",
+      "bytes": 33329,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/b90120b9aa5fabc560886b0216e3811bc8be18544ea54c108eda8933bf7fad82.docx",
+      "name": "2024-2025学年河北省石家庄市裕华区八年级（上）期中语文参考答案.docx.docx",
+      "sha256": "b90120b9aa5fabc560886b0216e3811bc8be18544ea54c108eda8933bf7fad82",
+      "bytes": 145039,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|T05": {
+    "paper": {
+      "url": "downloads/777be89cd2d02bf7a88cb0a01683f71a57cebfc5051c5461d0810ba7ec85fb63.docx",
+      "name": "2025-2026学年河北省石家庄四十一中教育集团八年级（上）期中语文试卷.docx.docx",
+      "sha256": "777be89cd2d02bf7a88cb0a01683f71a57cebfc5051c5461d0810ba7ec85fb63",
+      "bytes": 164739,
+      "format": "A3横向双栏"
+    }
+  },
+  "八上|T06": {
+    "paper": {
+      "url": "downloads/5b16106e2d953d347baee056f4afafc218456aaeceb509734c12c66ab720f6d6.docx",
+      "name": "2025-2026学年河北省石家庄四十二中八年级（上）期中语文试卷.docx.docx",
+      "sha256": "5b16106e2d953d347baee056f4afafc218456aaeceb509734c12c66ab720f6d6",
+      "bytes": 25789,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/69093eade03c22272d80c214321081b92b253eda467980db8f09dc3305c8991c.docx",
+      "name": "2025-2026学年河北省石家庄四十二中八年级（上）期中语文参考答案.docx.docx",
+      "sha256": "69093eade03c22272d80c214321081b92b253eda467980db8f09dc3305c8991c",
+      "bytes": 141909,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|T07": {
+    "paper": {
+      "url": "downloads/b620dae45a40e471623511bfac12014bbc9fa8e3eef55c6743701e9d192c2baf.docx",
+      "name": "2025-2026学年河北省石家庄外国语学校八年级（上）期中语文试卷.docx.docx",
+      "sha256": "b620dae45a40e471623511bfac12014bbc9fa8e3eef55c6743701e9d192c2baf",
+      "bytes": 31972,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/a438de0b9c2e085a45a1efe83e57f9f3db7bf3bae614d8bf3550f900f5f9c664.docx",
+      "name": "2025-2026学年河北省石家庄外国语学校八年级（上）期中语文参考答案.docx.docx",
+      "sha256": "a438de0b9c2e085a45a1efe83e57f9f3db7bf3bae614d8bf3550f900f5f9c664",
+      "bytes": 144346,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|T08": {
+    "paper": {
+      "url": "downloads/8ff6b575cc79056d544a4d0811b02acc5d90cab5feafa14499c3b84002aed646.docx",
+      "name": "2025-2026学年河北省石家庄市长安区八年级（上）期中语文试卷.docx.docx",
+      "sha256": "8ff6b575cc79056d544a4d0811b02acc5d90cab5feafa14499c3b84002aed646",
+      "bytes": 28930,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/9a85366a238d91fc84fcbddea7fa2cd5ff637a72588eb27c9f7c7a04500365ae.docx",
+      "name": "2025-2026学年河北省石家庄市长安区八年级（上）期中语文参考答案.docx.docx",
+      "sha256": "9a85366a238d91fc84fcbddea7fa2cd5ff637a72588eb27c9f7c7a04500365ae",
+      "bytes": 144597,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F01": {
+    "paper": {
+      "url": "downloads/bb384bf649e5000d249f981bda9086ba51b1e31a2116f844c0d8c63be8a1792a.docx",
+      "name": "河北省石家庄新华区2024—2025学年八年级下学期期末考试语文试题.pdf.docx",
+      "sha256": "bb384bf649e5000d249f981bda9086ba51b1e31a2116f844c0d8c63be8a1792a",
+      "bytes": 131801,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/51b7613396374f28b0df297b23ad77f1db26304cdb5700f9b46cdf364c17507c.docx",
+      "name": "河北省石家庄新华区2024—2025学年八年级下学期期末考试语文试题.pdf.docx",
+      "sha256": "51b7613396374f28b0df297b23ad77f1db26304cdb5700f9b46cdf364c17507c",
+      "bytes": 61662,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F02": {
+    "paper": {
+      "url": "downloads/8722cc398cbc8f8a78ef89fb15e5188fbf3021e7baea0a2a69a61fa6c97fd96c.docx",
+      "name": "精品解析：河北省石家庄第四十一中学2024-2025学年八年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "8722cc398cbc8f8a78ef89fb15e5188fbf3021e7baea0a2a69a61fa6c97fd96c",
+      "bytes": 1301143,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/492413a10680fc680fe17c1103e875f62af39beecc6168e1027863f1036bf1ee.docx",
+      "name": "精品解析：河北省石家庄第四十一中学2024-2025学年八年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "492413a10680fc680fe17c1103e875f62af39beecc6168e1027863f1036bf1ee",
+      "bytes": 1317169,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F03": {
+    "paper": {
+      "url": "downloads/ba434438a1b83674efa9547520d58161b9db258e03796b4eebe808d4867f1a3c.docx",
+      "name": "精品解析：河北省石家庄市外国语学校2024-2025学年八年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "ba434438a1b83674efa9547520d58161b9db258e03796b4eebe808d4867f1a3c",
+      "bytes": 2703627,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/8a1529f9713ce80b13c2d2e26c20563cc489c381136845b140cea6af793cabfe.docx",
+      "name": "精品解析：河北省石家庄市外国语学校2024-2025学年八年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "8a1529f9713ce80b13c2d2e26c20563cc489c381136845b140cea6af793cabfe",
+      "bytes": 2748178,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F04": {
+    "paper": {
+      "url": "downloads/3946ad04d195a80009d046d67e838b993cc7e86f9d986f94da7424be213c9598.docx",
+      "name": "精品解析：河北省石家庄长安区2024-2025学年八年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "3946ad04d195a80009d046d67e838b993cc7e86f9d986f94da7424be213c9598",
+      "bytes": 3806112,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/8d89c0fd5f6d0860dff04aeb5d1c29ee42e8e3915cdfd89f43fe8ab047c460fc.docx",
+      "name": "精品解析：河北省石家庄长安区2024-2025学年八年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "8d89c0fd5f6d0860dff04aeb5d1c29ee42e8e3915cdfd89f43fe8ab047c460fc",
+      "bytes": 3841250,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F05": {
+    "paper": {
+      "url": "downloads/45767f0ab1a1625b7e360c1f39a550915d023ef59d1e599c0d9741f92d580dc3.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2025-2026学年八年级下学期6月期末语文试题（原卷版）.docx.docx",
+      "sha256": "45767f0ab1a1625b7e360c1f39a550915d023ef59d1e599c0d9741f92d580dc3",
+      "bytes": 29602,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/610295e9cb5c1c6536b6fa472fc1b498ecad8519139804d378e360ef52dd9754.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2025-2026学年八年级下学期6月期末语文试题（原卷版）.docx.docx",
+      "sha256": "610295e9cb5c1c6536b6fa472fc1b498ecad8519139804d378e360ef52dd9754",
+      "bytes": 71475,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F06": {
+    "paper": {
+      "url": "downloads/6a379648eb2fc64df1210f30018ca39842283ee6a018e1bb87feb6b97eee2c28.docx",
+      "name": "精品解析：河北省石家庄市第十七中学2025-2026学年八年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "6a379648eb2fc64df1210f30018ca39842283ee6a018e1bb87feb6b97eee2c28",
+      "bytes": 221558,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/74a8c9a9bfc2feb583d507dc51ff6cdf1b3dfb5ac99d20c81d9ba6eb6da1a72c.docx",
+      "name": "精品解析：河北省石家庄市第十七中学2025-2026学年八年级下学期期末语文试题（原卷版）.docx.docx",
+      "sha256": "74a8c9a9bfc2feb583d507dc51ff6cdf1b3dfb5ac99d20c81d9ba6eb6da1a72c",
+      "bytes": 261114,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F07": {
+    "paper": {
+      "url": "downloads/0356e1fc9e825e0afe717805a3c7c3ac84125f255d0fa5247e58dc64f7a5abfa.docx",
+      "name": "精品解析：河北石家庄市第二十三中学2025-2026学年八年级下学期期末语文试卷（原卷版）.docx.docx",
+      "sha256": "0356e1fc9e825e0afe717805a3c7c3ac84125f255d0fa5247e58dc64f7a5abfa",
+      "bytes": 30564,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/5e998a9bee89c882db62ba586666cedadec381c6e7a84150d45a3cc9cc8dbc98.docx",
+      "name": "精品解析：河北石家庄市第二十三中学2025-2026学年八年级下学期期末语文参考答案（原卷版）.docx.docx",
+      "sha256": "5e998a9bee89c882db62ba586666cedadec381c6e7a84150d45a3cc9cc8dbc98",
+      "bytes": 72736,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F08": {
+    "paper": {
+      "url": "downloads/a061ea97ad677553f024f2dc73a804b1caead4f4411bd4751bf16f2c8fd62a6f.docx",
+      "name": "精品解析：河北石家庄外国语教育集团2025-2026学年八年级下学期期末语文学业水平测试（原卷版）.docx.docx",
+      "sha256": "a061ea97ad677553f024f2dc73a804b1caead4f4411bd4751bf16f2c8fd62a6f",
+      "bytes": 259444,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/c325f7f6994e0cc8165ea15734f210a370f7c2dda71e8cd09ef00da41a44c44b.docx",
+      "name": "精品解析：河北石家庄外国语教育集团2025-2026学年八年级下学期期末语文学业水平测试（原卷版）.docx.docx",
+      "sha256": "c325f7f6994e0cc8165ea15734f210a370f7c2dda71e8cd09ef00da41a44c44b",
+      "bytes": 292083,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F09": {
+    "paper": {
+      "url": "downloads/f6f3577ba998e9d174bf392d21472918d3dd2eb762eadd142f9ea0105fc4e9f5.docx",
+      "name": "精品解析：河北石家庄市第四十八中学2025-2026学年八年级下学期7月期末语文试题（原卷版）.docx.docx",
+      "sha256": "f6f3577ba998e9d174bf392d21472918d3dd2eb762eadd142f9ea0105fc4e9f5",
+      "bytes": 32293,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/fd4769801b060d67985e693bedafdc0f779757afa4e80dc5d5ceda771dbb1a44.docx",
+      "name": "精品解析：河北石家庄市第四十八中学2025-2026学年八年级下学期7月期末语文试题（原卷版）.docx.docx",
+      "sha256": "fd4769801b060d67985e693bedafdc0f779757afa4e80dc5d5ceda771dbb1a44",
+      "bytes": 74816,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|F10": {
+    "paper": {
+      "url": "downloads/8e13b65364bb7db25b5c38bb3af210fd4208b407acd48ca69c79c71d141c8d54.docx",
+      "name": "精品解析：河北省石家庄市桥西区2025-2026学年八年级下学期6月期末语文试题（原卷版）.docx.docx",
+      "sha256": "8e13b65364bb7db25b5c38bb3af210fd4208b407acd48ca69c79c71d141c8d54",
+      "bytes": 221391,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/1152b83c71f22d1475db5dc42674aa1093d9004999190a607ed54be4c957cd37.docx",
+      "name": "精品解析：河北省石家庄市桥西区2025-2026学年八年级下学期6月期末语文试题（原卷版）.docx.docx",
+      "sha256": "1152b83c71f22d1475db5dc42674aa1093d9004999190a607ed54be4c957cd37",
+      "bytes": 262396,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|M01": {
+    "paper": {
+      "url": "downloads/aa110920ecc865635d4418f0d00ca113e73416ae37ab513111db8a3d885cb156.docx",
+      "name": "2024-2025学年河北省石家庄外国语学校八年级（下）期中语文试卷.docx.docx",
+      "sha256": "aa110920ecc865635d4418f0d00ca113e73416ae37ab513111db8a3d885cb156",
+      "bytes": 75836,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/ced7a447ad0bd2c88a524f59fa0b099458f0f44e0c113cbc4484c29c61235b9a.docx",
+      "name": "2024-2025学年河北省石家庄外国语学校八年级（下）期中语文参考答案.docx.docx",
+      "sha256": "ced7a447ad0bd2c88a524f59fa0b099458f0f44e0c113cbc4484c29c61235b9a",
+      "bytes": 242270,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|M02": {
+    "paper": {
+      "url": "downloads/48678d7e9ede94766f849ebb33f0a4f710b7cc6673edbf5d853fe81c35c0ba58.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2024-2025学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "48678d7e9ede94766f849ebb33f0a4f710b7cc6673edbf5d853fe81c35c0ba58",
+      "bytes": 32401,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/b12ff7f41722f10befe6e2c9e15271969a5e7af4ee5325fd194ea507ae220a92.docx",
+      "name": "精品解析：河北省石家庄市第四十中学2024-2025学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "b12ff7f41722f10befe6e2c9e15271969a5e7af4ee5325fd194ea507ae220a92",
+      "bytes": 74505,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|M03": {
+    "paper": {
+      "url": "downloads/31240a7c2b871e92843316cd9ab95a29c75b3418678d0af7258e03edb0c62287.docx",
+      "name": "河北省石家庄市第二十三中学2024-2025学年八年级下学期期中语文试卷.pdf.docx",
+      "sha256": "31240a7c2b871e92843316cd9ab95a29c75b3418678d0af7258e03edb0c62287",
+      "bytes": 427746,
+      "format": "A3横向双栏"
+    }
+  },
+  "八下|M04": {
+    "paper": {
+      "url": "downloads/8a7d8c4c15b825f3bca751c8f5770b889d7495c9710d08bd2c4ca176979abe5b.docx",
+      "name": "精品解析：河北省石家庄市第四十一中学2024-2025学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "8a7d8c4c15b825f3bca751c8f5770b889d7495c9710d08bd2c4ca176979abe5b",
+      "bytes": 47546,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/e7ba1705da79efbd5e28135fbfa471c94fcaac86727df4d68f65bd7dd1d8d43c.docx",
+      "name": "精品解析：河北省石家庄市第四十一中学2024-2025学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "e7ba1705da79efbd5e28135fbfa471c94fcaac86727df4d68f65bd7dd1d8d43c",
+      "bytes": 82297,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|M05": {
+    "paper": {
+      "url": "downloads/776ee3b94983d05fe0b4ae81c41cc6658c04364e84cf24b70b06e5944111334c.docx",
+      "name": "精品解析：河北省石家庄市第四十二中学2025-2026学年八年级下学期4月期中语文试题（原卷版）.docx.docx",
+      "sha256": "776ee3b94983d05fe0b4ae81c41cc6658c04364e84cf24b70b06e5944111334c",
+      "bytes": 33230,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/a1f8f65df56c1b0b2ea037b7214cccbebc37d1a84cfe26f2711b528e73a92287.docx",
+      "name": "精品解析：河北省石家庄市第四十二中学2025-2026学年八年级下学期4月期中语文试题（原卷版）.docx.docx",
+      "sha256": "a1f8f65df56c1b0b2ea037b7214cccbebc37d1a84cfe26f2711b528e73a92287",
+      "bytes": 72073,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|M06": {
+    "paper": {
+      "url": "downloads/02c61d12f434c6ba49b492741d834a2151e30a4833b67cf900d454f0f6c5c6d9.docx",
+      "name": "精品解析：河北省石家庄桥西区41中教育集团和第十中学2025-2026学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "02c61d12f434c6ba49b492741d834a2151e30a4833b67cf900d454f0f6c5c6d9",
+      "bytes": 37059,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/2e61041c830b7d01e7c00be84c7dc5802f75cfba1dcd58c96e2cce98cfd80a6c.docx",
+      "name": "精品解析：河北省石家庄桥西区41中教育集团和第十中学2025-2026学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "2e61041c830b7d01e7c00be84c7dc5802f75cfba1dcd58c96e2cce98cfd80a6c",
+      "bytes": 76247,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|M07": {
+    "paper": {
+      "url": "downloads/9c93d5a656872fe8b180e3e0321e31ab6c99200b3c6045e6bfcf5d3979f8e41d.docx",
+      "name": "精品解析：河北石家庄市第二十三中学2025-2026学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "9c93d5a656872fe8b180e3e0321e31ab6c99200b3c6045e6bfcf5d3979f8e41d",
+      "bytes": 103546,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/9c3da0e182c3bc0a0f0acb58da2349ac303da1317702e5cceab7984d003ae269.docx",
+      "name": "精品解析：河北石家庄市第二十三中学2025-2026学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "9c3da0e182c3bc0a0f0acb58da2349ac303da1317702e5cceab7984d003ae269",
+      "bytes": 142368,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|M08": {
+    "paper": {
+      "url": "downloads/0606bc4459e59f6e40b258e146547e17d8efbf93a04ee6a3f61a1269eaf7d3d7.docx",
+      "name": "精品解析：河北石家庄外国语教育集团2025-2026学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "0606bc4459e59f6e40b258e146547e17d8efbf93a04ee6a3f61a1269eaf7d3d7",
+      "bytes": 6326857,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/98463ca13579156dd575e7f56bde55bca8ebf6f278b7b140f347e7817a97a59d.docx",
+      "name": "精品解析：河北石家庄外国语教育集团2025-2026学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "98463ca13579156dd575e7f56bde55bca8ebf6f278b7b140f347e7817a97a59d",
+      "bytes": 6348033,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八下|M09": {
+    "paper": {
+      "url": "downloads/45db42f84e6232510d3f7b2438b057da3e10cbab02c629e4a7519657f5c1b5eb.docx",
+      "name": "精品解析：河北石家庄市第四十中学2025-2026学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "45db42f84e6232510d3f7b2438b057da3e10cbab02c629e4a7519657f5c1b5eb",
+      "bytes": 32789,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/ab6b46a06af4cb0b24531dfc4b9c97e9aedeb8724ba75442ccf52d35a04d5257.docx",
+      "name": "精品解析：河北石家庄市第四十中学2025-2026学年八年级下学期期中语文试题（原卷版）.docx.docx",
+      "sha256": "ab6b46a06af4cb0b24531dfc4b9c97e9aedeb8724ba75442ccf52d35a04d5257",
+      "bytes": 71111,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-40-M": {
+    "paper": {
+      "url": "downloads/21e6f0c327cb90807aa666802638298d41a753eff583ae4695940b75f2612ee2.docx",
+      "name": "2026-2027学年河北省石家庄市第四十中学七年级上学期期中语文试卷（含答案）.docx",
+      "sha256": "21e6f0c327cb90807aa666802638298d41a753eff583ae4695940b75f2612ee2",
+      "bytes": 76136,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/c6b657154ad7057f14db765c9efc480d5f44cd4498a3e7a79ca46f51e8f32d6c.docx",
+      "name": "2026-2027学年河北省石家庄市第四十中学七年级上学期期中语文参考答案（含答案）.docx",
+      "sha256": "c6b657154ad7057f14db765c9efc480d5f44cd4498a3e7a79ca46f51e8f32d6c",
+      "bytes": 47756,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|26-40-M": {
+    "paper": {
+      "url": "downloads/71e800107b89747d1ba66781a06b0b3a6399a5ef892e2db3b17f374c289e6d8e.docx",
+      "name": "2026-2027学年河北省石家庄市第四十中学八年级上学期期中语文试卷（含答案）.docx",
+      "sha256": "71e800107b89747d1ba66781a06b0b3a6399a5ef892e2db3b17f374c289e6d8e",
+      "bytes": 84234,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/71b200f7dd7da223446d57539aca945d48ae241116a0570254dd4af2ec7de51e.docx",
+      "name": "2026-2027学年河北省石家庄市第四十中学八年级上学期期中语文参考答案（含答案）.docx",
+      "sha256": "71b200f7dd7da223446d57539aca945d48ae241116a0570254dd4af2ec7de51e",
+      "bytes": 47748,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-27-M": {
+    "paper": {
+      "url": "downloads/2ee47715faeac55b1e2f9b20ce1d16829dba5c9c5c088b8ce60217cf29083593.docx",
+      "name": "2026-2027学年河北省石家庄市第二十七中学七年级上学期期中语文试卷（含答案）.docx",
+      "sha256": "2ee47715faeac55b1e2f9b20ce1d16829dba5c9c5c088b8ce60217cf29083593",
+      "bytes": 72287,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/13beac12093288bc05636b5d9be4be32934b722e260fcb80f93aa35dcd53832d.docx",
+      "name": "2026-2027学年河北省石家庄市第二十七中学七年级上学期期中语文参考答案（含答案）.docx",
+      "sha256": "13beac12093288bc05636b5d9be4be32934b722e260fcb80f93aa35dcd53832d",
+      "bytes": 46158,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|26-27-M": {
+    "paper": {
+      "url": "downloads/73b0d78521d76e3125cbc3bb87fee4b58346fd87a076f4e7702c14058609737b.docx",
+      "name": "2026—2027学年 石家庄市第二十七中学 八上期中语文试卷.docx",
+      "sha256": "73b0d78521d76e3125cbc3bb87fee4b58346fd87a076f4e7702c14058609737b",
+      "bytes": 175603,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/4cd90ec0e88ff8cd1bd5d7a0d95059d917fd7d8d87f08a57731090e24453648a.docx",
+      "name": "2026—2027学年 石家庄市第二十七中学 八上期中语文参考答案.docx",
+      "sha256": "4cd90ec0e88ff8cd1bd5d7a0d95059d917fd7d8d87f08a57731090e24453648a",
+      "bytes": 42466,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|26-09-M": {
+    "paper": {
+      "url": "downloads/eb1fb89ac59c2432ea79b4ffc9de8c85f4acca25d20cca86138212c3fde9fb3e.docx",
+      "name": "2026—2027学年 石家庄市第九中学 九上期中语文试卷.docx",
+      "sha256": "eb1fb89ac59c2432ea79b4ffc9de8c85f4acca25d20cca86138212c3fde9fb3e",
+      "bytes": 73575,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/522a763ae1f4f6392ebcd3e6560a73899a3a0496bfa36da2cb861b6b4a99a8ff.docx",
+      "name": "2026—2027学年 石家庄市第九中学 九上期中语文参考答案.docx",
+      "sha256": "522a763ae1f4f6392ebcd3e6560a73899a3a0496bfa36da2cb861b6b4a99a8ff",
+      "bytes": 40768,
+      "format": "A4纵向单栏"
+    }
+  },
+  "九上|26-81-M": {
+    "paper": {
+      "url": "downloads/37e5f2ceb7c4073b4f481d9f6836d2d2ca31a40bb3bfe70b6d751cf5d792d59e.docx",
+      "name": "2026—2027学年 石家庄市第八十一中学 九上期中语文试卷.docx",
+      "sha256": "37e5f2ceb7c4073b4f481d9f6836d2d2ca31a40bb3bfe70b6d751cf5d792d59e",
+      "bytes": 71056,
+      "format": "A3横向双栏"
+    }
+  },
+  "九上|INC-23-NOV": {
+    "paper": {
+      "url": "downloads/4f3cb01ed8b251857d6620f3a0e07d7816775993059022f6f54da7bfdcce6b29.docx",
+      "name": "2026—2027学年 石家庄市第二十三中学 九上期中语文试卷.docx",
+      "sha256": "4f3cb01ed8b251857d6620f3a0e07d7816775993059022f6f54da7bfdcce6b29",
+      "bytes": 78326,
+      "format": "A3横向双栏"
+    }
+  },
+  "八上|26-09-M": {
+    "paper": {
+      "url": "downloads/a14bb7e47fd7f24b972c625af3519f1b1cd05b6077464ef757f0aa29c31275e2.docx",
+      "name": "2026—2027学年 石家庄市第九中学 八上期中语文试卷.docx",
+      "sha256": "a14bb7e47fd7f24b972c625af3519f1b1cd05b6077464ef757f0aa29c31275e2",
+      "bytes": 319143,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/e8b5cd65cb6bd09f50ba441b2f162cdf1855b5dc1d702061df44c39bc5f504ce.docx",
+      "name": "2026—2027学年 石家庄市第九中学 八上期中语文参考答案.docx",
+      "sha256": "e8b5cd65cb6bd09f50ba441b2f162cdf1855b5dc1d702061df44c39bc5f504ce",
+      "bytes": 39697,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-09-M": {
+    "paper": {
+      "url": "downloads/780dbbbc345cf4d87c69a5bb9e176e343fe2a1ec12417476f9975058b0985ceb.docx",
+      "name": "2026—2027学年 石家庄市第九中学 七上期中语文试卷.docx",
+      "sha256": "780dbbbc345cf4d87c69a5bb9e176e343fe2a1ec12417476f9975058b0985ceb",
+      "bytes": 70777,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/5fa94a63dad24168bcf7e55d5a787875e37a5e969c1f4e2f634c644b11966e6f.docx",
+      "name": "2026—2027学年 石家庄市第九中学 七上期中语文参考答案.docx",
+      "sha256": "5fa94a63dad24168bcf7e55d5a787875e37a5e969c1f4e2f634c644b11966e6f",
+      "bytes": 39653,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-17-M": {
+    "paper": {
+      "url": "downloads/87222a5eafc709af6bab4220218a71091b68916747272f565dffc36721a5bb37.docx",
+      "name": "2026-2027 学年河北省石家庄市第十七中学七年级（上）期中语文试卷.docx",
+      "sha256": "87222a5eafc709af6bab4220218a71091b68916747272f565dffc36721a5bb37",
+      "bytes": 77550,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/e4bf28ee0d8bc680ef1b557e70ab3de5f00cb9c12e9602277d3bf0f87e7e626c.docx",
+      "name": "2026-2027 学年河北省石家庄市第十七中学七年级（上）期中语文参考答案.docx",
+      "sha256": "e4bf28ee0d8bc680ef1b557e70ab3de5f00cb9c12e9602277d3bf0f87e7e626c",
+      "bytes": 49162,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-23-M": {
+    "paper": {
+      "url": "downloads/f209fe6e279aa776c4daf9d55639521f1f5a138c18295a2d833e146f61a09963.docx",
+      "name": "2026—2027学年 石家庄市第二十三中学 七上期中语文试卷.docx",
+      "sha256": "f209fe6e279aa776c4daf9d55639521f1f5a138c18295a2d833e146f61a09963",
+      "bytes": 75093,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/8c3f1af921f880f0eb78d515b7d855f2c548717b2e8260a75c9240b38de20064.docx",
+      "name": "2026—2027学年 石家庄市第二十三中学 七上期中语文参考答案.docx",
+      "sha256": "8c3f1af921f880f0eb78d515b7d855f2c548717b2e8260a75c9240b38de20064",
+      "bytes": 41030,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-44-M": {
+    "paper": {
+      "url": "downloads/35e655dc60282032f134e3e090192a76c8be8719a0926416ad4157c1554d269f.docx",
+      "name": "2026—2027学年 石家庄市第四十四中学 七上期中语文试卷.docx",
+      "sha256": "35e655dc60282032f134e3e090192a76c8be8719a0926416ad4157c1554d269f",
+      "bytes": 79584,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/ac080de6ad1afa4a5b1b29ba02026d74a30d8399155a304ba75983cf7c0ec2ee.docx",
+      "name": "2026—2027学年 石家庄市第四十四中学 七上期中语文参考答案.docx",
+      "sha256": "ac080de6ad1afa4a5b1b29ba02026d74a30d8399155a304ba75983cf7c0ec2ee",
+      "bytes": 41457,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|26-43-M": {
+    "paper": {
+      "url": "downloads/70dc78bbc7b4800a8d2c0434845e0cd3caa9b2024827accec42182f3283fdd63.docx",
+      "name": "2026—2027学年 石家庄市第四十三中学 八上期中语文试卷.docx",
+      "sha256": "70dc78bbc7b4800a8d2c0434845e0cd3caa9b2024827accec42182f3283fdd63",
+      "bytes": 79645,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/26dbaaea133eabc6db87e669c4bd9e741ce0b942f779e764b6c6effc3dfb6e3e.docx",
+      "name": "2026—2027学年 石家庄市第四十三中学 八上期中语文参考答案.docx",
+      "sha256": "26dbaaea133eabc6db87e669c4bd9e741ce0b942f779e764b6c6effc3dfb6e3e",
+      "bytes": 42255,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-81-M": {
+    "paper": {
+      "url": "downloads/0fc99b2ac4f4f47765ca1a94fcb7c6a02794841bad35137cf63b586f32e8f43a.docx",
+      "name": "2026—2027学年 石家庄市第八十一中学 七上期中语文试卷.docx",
+      "sha256": "0fc99b2ac4f4f47765ca1a94fcb7c6a02794841bad35137cf63b586f32e8f43a",
+      "bytes": 73683,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/debfefd832b62d69602519bce86b1d0f4c03957b4267ef78808d85d809f0a230.docx",
+      "name": "2026—2027学年 石家庄市第八十一中学 七上期中语文参考答案.docx",
+      "sha256": "debfefd832b62d69602519bce86b1d0f4c03957b4267ef78808d85d809f0a230",
+      "bytes": 41804,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-43-M": {
+    "paper": {
+      "url": "downloads/d87f3957dd5e18deecc0ede87e0b4e59475ca154eaa69f4720955fc3d145c630.docx",
+      "name": "2026—2027学年 石家庄市第四十三中学 七上期中语文试卷.docx",
+      "sha256": "d87f3957dd5e18deecc0ede87e0b4e59475ca154eaa69f4720955fc3d145c630",
+      "bytes": 124154,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/829234a1dbafe164b06f2c568c7eaada4bc9b40b981a1e94d18546bbe59999bd.docx",
+      "name": "2026—2027学年 石家庄市第四十三中学 七上期中语文参考答案.docx",
+      "sha256": "829234a1dbafe164b06f2c568c7eaada4bc9b40b981a1e94d18546bbe59999bd",
+      "bytes": 41736,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|26-23-M": {
+    "paper": {
+      "url": "downloads/516c12370b1c13b328480d636a3a0e2502af498777d011732c87de1c26493a17.docx",
+      "name": "2026—2027学年 石家庄市第二十三中学 八上期中语文试卷.docx",
+      "sha256": "516c12370b1c13b328480d636a3a0e2502af498777d011732c87de1c26493a17",
+      "bytes": 73650,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/2dc8a865283aac57d25aa4f93b72053a124b9919a38edfd9ca0ce41f3a504c39.docx",
+      "name": "2026—2027学年 石家庄市第二十三中学 八上期中语文参考答案.docx",
+      "sha256": "2dc8a865283aac57d25aa4f93b72053a124b9919a38edfd9ca0ce41f3a504c39",
+      "bytes": 39714,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-28-Q1": {
+    "paper": {
+      "url": "downloads/a8feb66f69dcf1e5aa0a9ea637a54ed5472860d338198078f30957d9fdf40a49.docx",
+      "name": "2024-2025学年 石家庄二十八中 七上第一次月考语文试卷.docx",
+      "sha256": "a8feb66f69dcf1e5aa0a9ea637a54ed5472860d338198078f30957d9fdf40a49",
+      "bytes": 291721,
+      "format": "A3横向双栏"
+    }
+  },
+  "八下|24-40-F": {
+    "paper": {
+      "url": "downloads/7f8729208f52df27183ca897117282f120afaea36b543f9786e98439ef2b529f.docx",
+      "name": "2024-2025学年 石家庄四十中 八下期末语文试卷.docx",
+      "sha256": "7f8729208f52df27183ca897117282f120afaea36b543f9786e98439ef2b529f",
+      "bytes": 34219,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/6a83e844e8be1d7f3cd3b695db625e9f38c7b60e759cec77fc01686821f768ba.docx",
+      "name": "2024-2025学年 石家庄四十中 八下期末语文参考答案.docx",
+      "sha256": "6a83e844e8be1d7f3cd3b695db625e9f38c7b60e759cec77fc01686821f768ba",
+      "bytes": 63497,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|24-41-OCT": {
+    "paper": {
+      "url": "downloads/631f3d6953b085e1c983efc936562a31eaeb00a3e8d6b360026cb038c0c12b51.docx",
+      "name": "2024-2025学年 石家庄四十一中 七上10月月考语文试卷.docx",
+      "sha256": "631f3d6953b085e1c983efc936562a31eaeb00a3e8d6b360026cb038c0c12b51",
+      "bytes": 21979,
+      "format": "A3横向双栏"
+    }
+  },
+  "七上|24-41-M": {
+    "paper": {
+      "url": "downloads/5e0ee4afd86caa182c0a92a54e6e18618882e54d538e8ca438dec35e7d8112ec.docx",
+      "name": "2024-2025学年 石家庄四十一中 七上期中语文试卷.docx",
+      "sha256": "5e0ee4afd86caa182c0a92a54e6e18618882e54d538e8ca438dec35e7d8112ec",
+      "bytes": 28401,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/f0c98851e20c235fc130a90beb9b0bf1c67bd7e02ddf697a2e7fba2587e2c211.docx",
+      "name": "2024-2025学年 石家庄四十一中 七上期中语文参考答案.docx",
+      "sha256": "f0c98851e20c235fc130a90beb9b0bf1c67bd7e02ddf697a2e7fba2587e2c211",
+      "bytes": 28219,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|24-42-M": {
+    "paper": {
+      "url": "downloads/e50779e5052c615b3cf3da7e01a85848ec2b787423056b7f4b9a26af0ef02fd8.docx",
+      "name": "2024-2025学年 石家庄四十二中 七下期中语文试卷.docx",
+      "sha256": "e50779e5052c615b3cf3da7e01a85848ec2b787423056b7f4b9a26af0ef02fd8",
+      "bytes": 95230,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/7f743925e739ac9ca3df7f6f4429090e4b9a03c434e8003d528b5d756caf63f5.docx",
+      "name": "2024-2025学年 石家庄四十二中 七下期中语文参考答案.docx",
+      "sha256": "7f743925e739ac9ca3df7f6f4429090e4b9a03c434e8003d528b5d756caf63f5",
+      "bytes": 164917,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|24-43G-M": {
+    "paper": {
+      "url": "downloads/5b7618d81a7a1f0bef660bbbdf3b3b75f7f10963163e3d5277df4a85e843d289.docx",
+      "name": "2024-2025学年 石家庄四十三中教育集团 八上期中语文试卷.docx",
+      "sha256": "5b7618d81a7a1f0bef660bbbdf3b3b75f7f10963163e3d5277df4a85e843d289",
+      "bytes": 72899,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/a9f566035d237e91f7640634c10a5fb5b2ac4a8a34517df5efc9bc46819d7b39.docx",
+      "name": "2024-2025学年 石家庄四十三中教育集团 八上期中语文参考答案.docx",
+      "sha256": "a9f566035d237e91f7640634c10a5fb5b2ac4a8a34517df5efc9bc46819d7b39",
+      "bytes": 41994,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|25-28-M": {
+    "paper": {
+      "url": "downloads/41960ab56a35a3c961fe80d14d440c09c20c76cef7a3f8fabd262032b91faff4.docx",
+      "name": "2025-2026学年 石家庄二十八中 八上期中语文试卷.docx",
+      "sha256": "41960ab56a35a3c961fe80d14d440c09c20c76cef7a3f8fabd262032b91faff4",
+      "bytes": 128812,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/bb7c8033f00f55efa2d1e677c056dbacfdf625a2e7c3299451d73550c7005e94.docx",
+      "name": "2025-2026学年 石家庄二十八中 八上期中语文参考答案.docx",
+      "sha256": "bb7c8033f00f55efa2d1e677c056dbacfdf625a2e7c3299451d73550c7005e94",
+      "bytes": 121722,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|25-40-M": {
+    "paper": {
+      "url": "downloads/94ad6d29cd771cdcf54612967b860b4e9b6b5e04a6100a631c3228f08184f209.docx",
+      "name": "2025-2026学年 石家庄四十中 八上期中语文试卷.docx",
+      "sha256": "94ad6d29cd771cdcf54612967b860b4e9b6b5e04a6100a631c3228f08184f209",
+      "bytes": 28510,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/cced22047e5bf503fefd234c17f1051b6a2bc4b9687f088617eff6ae8cdf815a.docx",
+      "name": "2025-2026学年 石家庄四十中 八上期中语文参考答案.docx",
+      "sha256": "cced22047e5bf503fefd234c17f1051b6a2bc4b9687f088617eff6ae8cdf815a",
+      "bytes": 25898,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|25-41-F": {
+    "paper": {
+      "url": "downloads/d63f8f3c503d1080a1d95cad823b146502e7c5b4ba199ae84e534b0f902eeb98.docx",
+      "name": "2025-2026学年 石家庄四十一中 八上期末语文试卷.docx",
+      "sha256": "d63f8f3c503d1080a1d95cad823b146502e7c5b4ba199ae84e534b0f902eeb98",
+      "bytes": 1298216,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/7121b834b6cd81c698bda0aec1b6e0d6f3a3836b8025007770fa6ba3ddb0b9a9.docx",
+      "name": "2025-2026学年 石家庄四十一中 八上期末语文参考答案.docx",
+      "sha256": "7121b834b6cd81c698bda0aec1b6e0d6f3a3836b8025007770fa6ba3ddb0b9a9",
+      "bytes": 1257595,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|25-42G-M": {
+    "paper": {
+      "url": "downloads/eeffc21160334926f62ff4c886bfa6c54f8d5e80758a21b5bc39787aa7654123.docx",
+      "name": "2025-2026学年 石家庄四十二中教育集团 八上期中语文试卷.docx",
+      "sha256": "eeffc21160334926f62ff4c886bfa6c54f8d5e80758a21b5bc39787aa7654123",
+      "bytes": 31730,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/c0d695ebcae877b8a92e527b6649f12a8340297bfaff561785970d412b518f85.docx",
+      "name": "2025-2026学年 石家庄四十二中教育集团 八上期中语文参考答案.docx",
+      "sha256": "c0d695ebcae877b8a92e527b6649f12a8340297bfaff561785970d412b518f85",
+      "bytes": 27830,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|25-81-F": {
+    "paper": {
+      "url": "downloads/5b3165fc3658112e180e121a3d466be4d54931982fd5bb8247718671cb2a24db.docx",
+      "name": "2025-2026学年 石家庄八十一中 八上期末语文试卷.docx",
+      "sha256": "5b3165fc3658112e180e121a3d466be4d54931982fd5bb8247718671cb2a24db",
+      "bytes": 32277,
+      "format": "A3横向双栏"
+    }
+  },
+  "八上|26-28-M": {
+    "paper": {
+      "url": "downloads/04f7367d2c1498f8867e7edd8e298ef179290c5c1a750face89c127d80a38b51.docx",
+      "name": "2026—2027学年 石家庄市第二十八中学 八上期中语文试卷.docx",
+      "sha256": "04f7367d2c1498f8867e7edd8e298ef179290c5c1a750face89c127d80a38b51",
+      "bytes": 79030,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/4ca5eeb52d03a3b6c57116b4c11b50ae77dbb62c756723a8e2e5558c19d904ae.docx",
+      "name": "2026—2027学年 石家庄市第二十八中学 八上期中语文参考答案.docx",
+      "sha256": "4ca5eeb52d03a3b6c57116b4c11b50ae77dbb62c756723a8e2e5558c19d904ae",
+      "bytes": 42736,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七下|25-27-F": {
+    "paper": {
+      "url": "downloads/3a413879d4455cebf64f103767194f9c615039db9bbf0de1da4803404bec00c3.docx",
+      "name": "2025—2026学年 石家庄市第二十七中学 七下期末语文试卷.docx",
+      "sha256": "3a413879d4455cebf64f103767194f9c615039db9bbf0de1da4803404bec00c3",
+      "bytes": 147692,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/e786cd3337817d0d1eab0aa19bbc7864601f4af1f1447a4a54ff89061d5b5754.docx",
+      "name": "2025—2026学年 石家庄市第二十七中学 七下期末语文参考答案.docx",
+      "sha256": "e786cd3337817d0d1eab0aa19bbc7864601f4af1f1447a4a54ff89061d5b5754",
+      "bytes": 42444,
+      "format": "A4纵向单栏"
+    }
+  },
+  "七上|26-41-M": {
+    "paper": {
+      "url": "downloads/550e57ed41f7b150e8fd8c9f7578210c20a6bf7af6d14d6d3e3e035ba2a9999f.docx",
+      "name": "2026—2027学年 石家庄市第四十一中学 七上期中语文试卷.docx",
+      "sha256": "550e57ed41f7b150e8fd8c9f7578210c20a6bf7af6d14d6d3e3e035ba2a9999f",
+      "bytes": 81078,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/02a1db57b80988689fec6b4924f72bf580da7e3de481b0b7342a63612efe299d.docx",
+      "name": "2026—2027学年 石家庄市第四十一中学 七上期中语文参考答案.docx",
+      "sha256": "02a1db57b80988689fec6b4924f72bf580da7e3de481b0b7342a63612efe299d",
+      "bytes": 40931,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|26-48-M": {
+    "paper": {
+      "url": "downloads/20f1ded09a7c080040047ab56bb5d772544f196438b38afd0a08c7b853825b27.docx",
+      "name": "2026—2027学年 石家庄市第四十八中学 八上期中语文试卷.docx",
+      "sha256": "20f1ded09a7c080040047ab56bb5d772544f196438b38afd0a08c7b853825b27",
+      "bytes": 38844,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/2f754bf7da67b65e476f06913b7fa919e28cfa6c1c15ddfde22f6cd17f27be60.docx",
+      "name": "2026—2027学年 石家庄市第四十八中学 八上期中语文参考答案.docx",
+      "sha256": "2f754bf7da67b65e476f06913b7fa919e28cfa6c1c15ddfde22f6cd17f27be60",
+      "bytes": 14077,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|26-81-M": {
+    "paper": {
+      "url": "downloads/aa4cbdfaa49a2df7bfbb4f336a021b9fdad6d49f3d5f044df3f2dca7b182fb41.docx",
+      "name": "2026—2027学年 石家庄市第八十一中学 八上期中语文试卷.docx",
+      "sha256": "aa4cbdfaa49a2df7bfbb4f336a021b9fdad6d49f3d5f044df3f2dca7b182fb41",
+      "bytes": 77062,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/bdcd658ec277d5dc66862a79c027dd39261802dca23ebc72ba19db2bcb4245fa.docx",
+      "name": "2026—2027学年 石家庄市第八十一中学 八上期中语文参考答案.docx",
+      "sha256": "bdcd658ec277d5dc66862a79c027dd39261802dca23ebc72ba19db2bcb4245fa",
+      "bytes": 40000,
+      "format": "A4纵向单栏"
+    }
+  },
+  "八上|26-17-M": {
+    "paper": {
+      "url": "downloads/112e8287161ddb62eb60b37a289b06d9d2ff4ba796826a8f8da41b0f6cb01ee5.docx",
+      "name": "2026-2027 学年河北省石家庄市第十七中学八年级（上）期中语文试卷.docx",
+      "sha256": "112e8287161ddb62eb60b37a289b06d9d2ff4ba796826a8f8da41b0f6cb01ee5",
+      "bytes": 64124,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/123e34c7c73158f110f79d6341cda070ec4181965b4243b82da12f9b7de82555.docx",
+      "name": "2026-2027 学年河北省石家庄市第十七中学八年级（上）期中语文参考答案.docx",
+      "sha256": "123e34c7c73158f110f79d6341cda070ec4181965b4243b82da12f9b7de82555",
+      "bytes": 49524,
+      "format": "A4纵向单栏"
+    }
+  }
+}
