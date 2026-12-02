@@ -1,0 +1,122 @@
+[
+  {
+    "paper": "七上|25-40-F",
+    "sha256": "af84d6fc4b3c1ae891b83424c91d7e63e982908fab49a14b7c327bf674bb6202"
+  },
+  {
+    "paper": "七上|25-41-OCT",
+    "sha256": "39fc6159bc6a30f966506a28bf1a5709af36a5bf76e3f694c5bb4476ced3c9d4"
+  },
+  {
+    "paper": "七上|25-81-F",
+    "sha256": "341ca214f9853babe130a4f391c1ea6714dcd9e426e83b37b07cbbd260cb2bb9"
+  },
+  {
+    "paper": "七上|25-HL-Q1",
+    "sha256": "1b14b3ceac9e3625bdfe28807629709b287092b87812a521826ed6c7e9d64471"
+  },
+  {
+    "paper": "七上|25-XH-F",
+    "sha256": "de3d9db2474b0857d73931af0cd2847ca689ebe1953512924bd0023b3c8f765c"
+  },
+  {
+    "paper": "七下|F02",
+    "sha256": "c6a8b69a88c8158b93e4a06cb84c513c9deeb9ba6e502973669b80dfeefca2f0"
+  },
+  {
+    "paper": "七下|M04",
+    "sha256": "11c634b16cca10531f2624c18ffcdc1dc83a9fc3d56d8796ec0bb8ca6b908a59"
+  },
+  {
+    "paper": "九上|F06",
+    "sha256": "17c0a8d99cb75fb122ad4a5ce6a531fbb60e3e6e090910d6f9a0a4577b989d0e"
+  },
+  {
+    "paper": "八上|F05",
+    "sha256": "beee5a45b97662bada6a13123fe3cdb6dda2ed7b5d3c2e71e7bb9c65d56297fa"
+  },
+  {
+    "paper": "八下|F01",
+    "sha256": "51b7613396374f28b0df297b23ad77f1db26304cdb5700f9b46cdf364c17507c"
+  },
+  {
+    "paper": "八上|26-27-M",
+    "sha256": "4cd90ec0e88ff8cd1bd5d7a0d95059d917fd7d8d87f08a57731090e24453648a"
+  },
+  {
+    "paper": "九上|26-09-M",
+    "sha256": "522a763ae1f4f6392ebcd3e6560a73899a3a0496bfa36da2cb861b6b4a99a8ff"
+  },
+  {
+    "paper": "八上|26-09-M",
+    "sha256": "e8b5cd65cb6bd09f50ba441b2f162cdf1855b5dc1d702061df44c39bc5f504ce"
+  },
+  {
+    "paper": "七上|26-09-M",
+    "sha256": "5fa94a63dad24168bcf7e55d5a787875e37a5e969c1f4e2f634c644b11966e6f"
+  },
+  {
+    "paper": "七上|26-23-M",
+    "sha256": "8c3f1af921f880f0eb78d515b7d855f2c548717b2e8260a75c9240b38de20064"
+  },
+  {
+    "paper": "七上|26-44-M",
+    "sha256": "ac080de6ad1afa4a5b1b29ba02026d74a30d8399155a304ba75983cf7c0ec2ee"
+  },
+  {
+    "paper": "八上|26-43-M",
+    "sha256": "26dbaaea133eabc6db87e669c4bd9e741ce0b942f779e764b6c6effc3dfb6e3e"
+  },
+  {
+    "paper": "七上|26-81-M",
+    "sha256": "debfefd832b62d69602519bce86b1d0f4c03957b4267ef78808d85d809f0a230"
+  },
+  {
+    "paper": "七上|26-43-M",
+    "sha256": "829234a1dbafe164b06f2c568c7eaada4bc9b40b981a1e94d18546bbe59999bd"
+  },
+  {
+    "paper": "八上|26-23-M",
+    "sha256": "2dc8a865283aac57d25aa4f93b72053a124b9919a38edfd9ca0ce41f3a504c39"
+  },
+  {
+    "paper": "八下|24-40-F",
+    "sha256": "6a83e844e8be1d7f3cd3b695db625e9f38c7b60e759cec77fc01686821f768ba"
+  },
+  {
+    "paper": "七上|24-41-M",
+    "sha256": "f0c98851e20c235fc130a90beb9b0bf1c67bd7e02ddf697a2e7fba2587e2c211"
+  },
+  {
+    "paper": "七下|24-42-M",
+    "sha256": "7f743925e739ac9ca3df7f6f4429090e4b9a03c434e8003d528b5d756caf63f5"
+  },
+  {
+    "paper": "八上|24-43G-M",
+    "sha256": "a9f566035d237e91f7640634c10a5fb5b2ac4a8a34517df5efc9bc46819d7b39"
+  },
+  {
+    "paper": "八上|25-28-M",
+    "sha256": "bb7c8033f00f55efa2d1e677c056dbacfdf625a2e7c3299451d73550c7005e94"
+  },
+  {
+    "paper": "八上|25-40-M",
+    "sha256": "cced22047e5bf503fefd234c17f1051b6a2bc4b9687f088617eff6ae8cdf815a"
+  },
+  {
+    "paper": "八上|25-41-F",
+    "sha256": "7121b834b6cd81c698bda0aec1b6e0d6f3a3836b8025007770fa6ba3ddb0b9a9"
+  },
+  {
+    "paper": "八上|25-42G-M",
+    "sha256": "c0d695ebcae877b8a92e527b6649f12a8340297bfaff561785970d412b518f85"
+  },
+  {
+    "paper": "七上|26-41-M",
+    "sha256": "02a1db57b80988689fec6b4924f72bf580da7e3de481b0b7342a63612efe299d"
+  },
+  {
+    "paper": "八上|26-81-M",
+    "sha256": "bdcd658ec277d5dc66862a79c027dd39261802dca23ebc72ba19db2bcb4245fa"
+  }
+]
