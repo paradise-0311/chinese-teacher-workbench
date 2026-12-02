@@ -7,4 +7,4 @@ for(const [id,entry] of Object.entries(bindings))for(const [kind,d] of Object.en
  assert.equal(raw.length,d.bytes,id);assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),d.sha256,id);
  layout(verifyDocx(file).xml,kind);kind==='paper'?papers++:answers++;
 }
-assert.equal(papers,144);assert.equal(answers,122);console.log(JSON.stringify({papers,answers,allDownloadLayoutsVerified:true}));
+assert.equal(papers,146);assert.equal(answers,126);console.log(JSON.stringify({papers,answers,allDownloadLayoutsVerified:true}));

@@ -1738,20 +1738,34 @@
   },
   "九上|26-81-M": {
     "paper": {
-      "url": "downloads/37e5f2ceb7c4073b4f481d9f6836d2d2ca31a40bb3bfe70b6d751cf5d792d59e.docx",
+      "url": "downloads/7f2b7c778f061adec1c828a4df29c95492f351eaead85d9bc36185141e8dc019.docx",
       "name": "2026-2027 学年河北省石家庄市第八十一中学九年级（上）期中语文试卷.docx",
-      "sha256": "37e5f2ceb7c4073b4f481d9f6836d2d2ca31a40bb3bfe70b6d751cf5d792d59e",
-      "bytes": 71056,
+      "sha256": "7f2b7c778f061adec1c828a4df29c95492f351eaead85d9bc36185141e8dc019",
+      "bytes": 53690,
       "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/21b474747b4788b714dfad17eced61e15c07aece0e6cbd0815bc35c6d804e237.docx",
+      "name": "2026-2027 学年河北省石家庄市第八十一中学九年级（上）期中语文参考答案.docx",
+      "sha256": "21b474747b4788b714dfad17eced61e15c07aece0e6cbd0815bc35c6d804e237",
+      "bytes": 41787,
+      "format": "A4纵向单栏"
     }
   },
   "九上|INC-23-NOV": {
     "paper": {
-      "url": "downloads/4f3cb01ed8b251857d6620f3a0e07d7816775993059022f6f54da7bfdcce6b29.docx",
+      "url": "downloads/8b0d5b290a32031cb433a46078eddbfef1db667c598af442f24789bf8b579960.docx",
       "name": "2026-2027 学年河北省石家庄市第二十三中学九年级（上）期中语文试卷.docx",
-      "sha256": "4f3cb01ed8b251857d6620f3a0e07d7816775993059022f6f54da7bfdcce6b29",
-      "bytes": 78326,
+      "sha256": "8b0d5b290a32031cb433a46078eddbfef1db667c598af442f24789bf8b579960",
+      "bytes": 58286,
       "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/5a93cbe94c2b73a60f9a7a787d86345ce42b4697aa545f3f21cc8d1095b50a27.docx",
+      "name": "2026-2027 学年河北省石家庄市第二十三中学九年级（上）期中语文参考答案.docx",
+      "sha256": "5a93cbe94c2b73a60f9a7a787d86345ce42b4697aa545f3f21cc8d1095b50a27",
+      "bytes": 41413,
+      "format": "A4纵向单栏"
     }
   },
   "八上|26-09-M": {
@@ -2146,6 +2160,38 @@
       "name": "2026-2027 学年河北省石家庄市第十七中学八年级（上）期中语文参考答案.docx",
       "sha256": "123e34c7c73158f110f79d6341cda070ec4181965b4243b82da12f9b7de82555",
       "bytes": 49524,
+      "format": "A4纵向单栏"
+    }
+  },
+  "incpaper_f9148fd7dcacb3f0280a9f47": {
+    "paper": {
+      "url": "downloads/c024a52b2cc1e409f76766c3f39baffa91f92e5338c7b16af97ae734e74be180.docx",
+      "name": "2026-2027 学年河北省石家庄市第二十八中学七年级（上）期中语文试卷.docx",
+      "sha256": "c024a52b2cc1e409f76766c3f39baffa91f92e5338c7b16af97ae734e74be180",
+      "bytes": 49971,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/4311fce5238701009160a8407c0fb9418d228902127a1190235205330350cc5e.docx",
+      "name": "2026-2027 学年河北省石家庄市第二十八中学七年级（上）期中语文参考答案.docx",
+      "sha256": "4311fce5238701009160a8407c0fb9418d228902127a1190235205330350cc5e",
+      "bytes": 49523,
+      "format": "A4纵向单栏"
+    }
+  },
+  "incpaper_e614de4531af25b090f35726": {
+    "paper": {
+      "url": "downloads/b561193fdd5b7074da17b4bf161540060b8b849321579cdca7dcd900fe37f1f5.docx",
+      "name": "2026-2027 学年河北省石家庄市第四十一中学九年级（上）期中语文试卷.docx",
+      "sha256": "b561193fdd5b7074da17b4bf161540060b8b849321579cdca7dcd900fe37f1f5",
+      "bytes": 50910,
+      "format": "A3横向双栏"
+    },
+    "answer": {
+      "url": "downloads/6fb6bafd4fea897dfec9bd289cb0f2a7adc8c2e4e9e6328265cd12dbfd22b0ec.docx",
+      "name": "2026-2027 学年河北省石家庄市第四十一中学九年级（上）期中语文参考答案.docx",
+      "sha256": "6fb6bafd4fea897dfec9bd289cb0f2a7adc8c2e4e9e6328265cd12dbfd22b0ec",
+      "bytes": 42917,
       "format": "A4纵向单栏"
     }
   }
