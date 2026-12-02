@@ -1,0 +1,39 @@
+name: Verify new exam layouts
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Candidate release
+        required: true
+        default: v0.2.1-web-min.7
+      asset:
+        description: DOCX review ZIP
+        required: true
+        default: document-review.zip
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download candidate documents
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE: ${{ inputs.release }}
+          ASSET: ${{ inputs.asset }}
+        run: gh release download "$RELEASE" --pattern "$ASSET" --output document-review.zip
+      - name: Install headless renderer and Chinese fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-noto-cjk fonts-arphic-ukai
+          python -m pip install pymupdf
+      - name: Render and check all candidate pages
+        run: python tests/render-exam-pages.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exam-page-review
+          path: exam-page-review
+          retention-days: 7
